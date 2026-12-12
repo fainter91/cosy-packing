@@ -1,0 +1,28 @@
+{
+  "built": "2026-12-12",
+  "development": false,
+  "unitySplash": false,
+  "scene": "Studio",
+  "files": [
+    {
+      "file": "Build/66f0ab09bf9d-Web.data.unityweb",
+      "bytes": 29146344,
+      "sha256": "66f0ab09bf9dace58b979456c42555d5f293fd6ff5faa4952a0acd7ea25fca08"
+    },
+    {
+      "file": "Build/b900d5d047b4-Web.framework.js.unityweb",
+      "bytes": 89138,
+      "sha256": "b900d5d047b4e1462bb8142cdd6f1d103a1c9aefe490241a6da8ecfd88ec40ce"
+    },
+    {
+      "file": "Build/002b3c8c2036-Web.loader.js",
+      "bytes": 47867,
+      "sha256": "002b3c8c2036ff67d866f9df689d6f998b6cdfe4dc7d409246f737d5babe128b"
+    },
+    {
+      "file": "Build/803858095269-Web.wasm.unityweb",
+      "bytes": 12191920,
+      "sha256": "8038580952693c09520b68e65cfc117d2e90b1fba5cf16456ac832f5495aa99a"
+    }
+  ]
+}

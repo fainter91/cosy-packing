@@ -3,22 +3,23 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Cosy Packing</title>
+    <title>Cosy Packing</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-  </head>
+  <style>html,body{margin:0;background:#f7ecd6;overflow:hidden}#unity-container{position:fixed!important;left:50%!important;top:0!important;transform:translateX(-50%)!important;width:min(100vw,56.25dvh)!important;height:100dvh!important}#unity-canvas{width:100%!important;height:100%!important;display:block}#unity-footer{display:none}</style>
+</head>
   <body>
     <div id="unity-container" class="unity-desktop">
       <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
-        <div id="unity-logo"></div>
+        <div id="unity-logo" style="visibility:hidden"></div>
         <div id="unity-progress-bar-empty">
           <div id="unity-progress-bar-full"></div>
         </div>
       </div>
       <div id="unity-warning"> </div>
       <div id="unity-footer">
-        <div id="unity-logo-title-footer"></div>
+
         <div id="unity-fullscreen-button"></div>
         <div id="unity-build-title">Cosy Packing</div>
       </div>
@@ -52,12 +53,12 @@
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/Web.loader.js";
+      var loaderUrl = buildUrl + "/002b3c8c2036-Web.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/Web.data.unityweb",
-        frameworkUrl: buildUrl + "/Web.framework.js.unityweb",
-        codeUrl: buildUrl + "/Web.wasm.unityweb",
+        dataUrl: buildUrl + "/66f0ab09bf9d-Web.data.unityweb",
+        frameworkUrl: buildUrl + "/b900d5d047b4-Web.framework.js.unityweb",
+        codeUrl: buildUrl + "/803858095269-Web.wasm.unityweb",
         streamingAssetsUrl: "StreamingAssets",
         companyName: "fainter91",
         productName: "Cosy Packing",
