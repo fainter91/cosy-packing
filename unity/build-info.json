@@ -5,24 +5,24 @@
   "scene": "Studio",
   "files": [
     {
-      "file": "Build/c667aaa16347-Web.data.unityweb",
-      "bytes": 29146250,
-      "sha256": "c667aaa163471d2c3272c29929c351eaa33233496cced44f89aa540d67c6ccc4"
+      "file": "Build/476279a3656d-Web.data.unityweb",
+      "bytes": 29146274,
+      "sha256": "476279a3656d6e28f3fcddfb481a96d7084702535a0cbd1c92b718333ac97c22"
     },
     {
-      "file": "Build/7304e9e2c5d5-Web.framework.js.unityweb",
+      "file": "Build/e439df3b1fea-Web.framework.js.unityweb",
       "bytes": 89138,
-      "sha256": "7304e9e2c5d5d7b18cc96f7c9f5ef86fee0d1b0fc7b6d918ddc4ebc04bf94958"
+      "sha256": "e439df3b1feaa1a14def272286e080734a80bad5005400563457ad83bfcddfc5"
     },
     {
-      "file": "Build/ecd9b8b6606f-Web.loader.js",
+      "file": "Build/fe87538bdded-Web.loader.js",
       "bytes": 47867,
-      "sha256": "ecd9b8b6606f16c4edd1245b810ab96be18f85b9a4c3c5d148bb86e12fd00219"
+      "sha256": "fe87538bddedaf25a7110e0867c8f5581fcd1158c9ff0494f4646cc377e11223"
     },
     {
-      "file": "Build/e84f570f35fe-Web.wasm.unityweb",
-      "bytes": 12190675,
-      "sha256": "e84f570f35fe05e367c3b6d818d40ad1b15531fc8f22032c40bf06577ebea268"
+      "file": "Build/42e4cce6f700-Web.wasm.unityweb",
+      "bytes": 12192289,
+      "sha256": "42e4cce6f700e755135c253c9b3dca4105053b9cecfe15e1251c745832e56dbe"
     }
   ]
 }
