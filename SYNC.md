@@ -65,3 +65,7 @@ Unity release build: Succeeded, totalErrors0, Development/Splash отключе�
 ## Unity WebGL 1.0.4 — 13.12.2026
 
 По команде владельца пересобран плеер в /unity/: громкость 6 треков выровнена (~-15.4 LUFS), музыка на 75% от прежнего уровня, вибрация в вебе через navigator.vibrate (Android-браузеры; iOS Safari не поддерживает). Исходный коммит Unity: b418ade. Release build Succeeded, runtime 65,575,025 байт.
+
+## Unity WebGL 1.0.5 — 13.12.2026
+
+По команде владельца пересобран плеер: добавлен удалённый конфиг unity/config.json (громкость музыки/звуков 0–1, правится без пересборки; владелец разрешил менять его свободно). Сейчас musicVolume 0.24. Исходный коммит Unity: 3f64d9b.
