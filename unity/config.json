@@ -1,5 +1,44 @@
 {
-  "_help": "Настройки игры без пересборки. Громкость от 0 до 1. Изменения применяются при следующем запуске/обновлении страницы (кеш GitHub Pages до ~10 минут).",
+  "_help": "Настройки игры без пересборки. Описание всех полей: unity/CONFIG.md. Применяются при следующем открытии страницы (кеш GitHub Pages до ~10 минут).",
   "musicVolume": 0.24,
-  "soundVolume": 1.0
+  "soundVolume": 1.0,
+  "musicFadeSeconds": 1.5,
+  "sounds": { "button": 1.0, "paper": 1.0, "tape": 1.0, "drop": 1.0, "complete": 1.0, "ship": 1.0, "stars": 1.0 },
+  "haptics": { "minGapMs": 75, "webLight": [8], "webSuccess": [14, 60, 22] },
+  "balance": {
+    "threeStarTimeLeft": 0.6667,
+    "twoStarTimeLeft": 0.3333,
+    "twoStarDelivered": 0.6667,
+    "timeScale": 1.0,
+    "autoCloseSeconds": 0.35,
+    "closeSeconds": 1.19,
+    "shippingSeconds": 0.42
+  },
+  "economy": {
+    "startBoxes": 10,
+    "startGems": 30,
+    "boxCapacity": 10,
+    "capacityPerCollection": 2,
+    "capacityBonusCollections": 3,
+    "boxRefillMinutes": 10,
+    "boxesPerOrder": 1,
+    "refillCost": 20,
+    "adBoxes": 3,
+    "collectionReward": 20,
+    "orderReward": 0,
+    "ratingResetCost": 20,
+    "ratingWindow": 5,
+    "ratingGrace": 3,
+    "ratingBlockBelow": 3.0,
+    "ratingResetHours": 2
+  },
+  "features": {
+    "demoAd": true,
+    "rotationHint": true,
+    "swipeHint": true,
+    "rotationHintDelay": 3.2,
+    "swipeHintDelay": 0.8,
+    "remoteCampaign": true
+  },
+  "texts": []
 }
