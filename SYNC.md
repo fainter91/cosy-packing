@@ -69,3 +69,7 @@ Unity release build: Succeeded, totalErrors0, Development/Splash отключе�
 ## Unity WebGL 1.0.5 — 13.12.2026
 
 По команде владельца пересобран плеер: добавлен удалённый конфиг unity/config.json (громкость музыки/звуков 0–1, правится без пересборки; владелец разрешил менять его свободно). Сейчас musicVolume 0.24. Исходный коммит Unity: 3f64d9b.
+
+## Unity WebGL 1.0.6 — 13.12.2026
+
+По команде владельца пересобран плеер: полный удалённый конфиг (unity/config.json, описание unity/CONFIG.md) и удалённая кампания (unity/campaign.json, со следующего запуска). Исходный коммит Unity: 0f3c6b2.
