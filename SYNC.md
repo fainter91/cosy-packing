@@ -61,3 +61,7 @@ Unity release build: Succeeded, totalErrors0, Development/Splash отключе�
 ## Unity WebGL — плейлист из 6 треков — 13.12.2026
 
 По команде владельца пересобран плеер в /unity/: добавлен музыкальный плейлист из 6 треков (Client.Music.cs, Resources/CosyPacking/Audio). Исходный коммит Unity: 8cb14af. Release build Succeeded, Development/Splash отключены; runtime 65,556,161 байт (mp3 добавили ~19 МБ). Хеши в unity/build-info.json.
+
+## Unity WebGL 1.0.4 — 13.12.2026
+
+По команде владельца пересобран плеер в /unity/: громкость 6 треков выровнена (~-15.4 LUFS), музыка на 75% от прежнего уровня, вибрация в вебе через navigator.vibrate (Android-браузеры; iOS Safari не поддерживает). Исходный коммит Unity: b418ade. Release build Succeeded, runtime 65,575,025 байт.
