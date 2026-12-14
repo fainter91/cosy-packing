@@ -3,8 +3,26 @@
   "musicVolume": 0.24,
   "soundVolume": 1.0,
   "musicFadeSeconds": 1.5,
-  "sounds": { "button": 1.0, "paper": 1.0, "tape": 1.0, "drop": 1.0, "complete": 1.0, "ship": 1.0, "stars": 1.0 },
-  "haptics": { "minGapMs": 75, "webLight": [8], "webSuccess": [14, 60, 22] },
+  "sounds": {
+    "button": 1.0,
+    "paper": 1.0,
+    "tape": 1.0,
+    "drop": 1.0,
+    "complete": 1.0,
+    "ship": 1.0,
+    "stars": 1.0
+  },
+  "haptics": {
+    "minGapMs": 75,
+    "webLight": [
+      8
+    ],
+    "webSuccess": [
+      14,
+      60,
+      22
+    ]
+  },
   "balance": {
     "threeStarTimeLeft": 0.6667,
     "twoStarTimeLeft": 0.3333,
@@ -23,15 +41,52 @@
     "boxRefillMinutes": 10,
     "boxesPerOrder": 1,
     "refillCost": 20,
-    "adBoxes": 3,
-    "collectionReward": 10,
+    "adBoxes": 1,
+    "collectionReward": 0,
     "perfectReward": 15,
-    "orderReward": 0,
+    "expressAfterOrders": 10,
+    "expressHours": 4,
+    "expressTime": 0.6,
+    "expressReward": 8,
+    "expressJackpot": 7,
+    "giftReward": 5,
+    "giftWeekReward": 25,
+    "interstitialAfterOrders": 15,
+    "interstitialEvery": 3,
+    "interstitialGapMinutes": 3,
+    "interstitialAfterRewardedMinutes": 3,
+    "adSeconds": 3,
+    "noAdsPrice": "$2.99",
+    "orderReward": 1,
     "ratingResetCost": 20,
     "ratingWindow": 5,
     "ratingGrace": 3,
     "ratingBlockBelow": 3.0,
-    "ratingResetHours": 2
+    "ratingResetHours": 2,
+    "extraTimeOffers": 1,
+    "extraTimeSeconds": 15,
+    "extraTimeCost": 10,
+    "doubleRewards": true,
+    "gemPacks": [
+      50,
+      150,
+      400
+    ],
+    "gemPackPrices": [
+      "$0.99",
+      "$1.99",
+      "$4.99"
+    ],
+    "orderPay": 0,
+    "orderTip": 0,
+    "freeCollections": 2,
+    "collectionPrice": 20,
+    "collectionPriceStep": 10,
+    "hintsStart": 0,
+    "hintIdleSeconds": 20,
+    "hintsFreePerOrder": 3,
+    "hintPack": 3,
+    "hintPackCost": 3
   },
   "features": {
     "demoAd": true,
