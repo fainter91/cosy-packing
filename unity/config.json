@@ -30,7 +30,25 @@
     "timeScale": 1.0,
     "autoCloseSeconds": 0.35,
     "closeSeconds": 1.19,
-    "shippingSeconds": 0.42
+    "shippingSeconds": 0.42,
+    "levelSeconds": [
+      45,
+      70,
+      95,
+      120,
+      150
+    ],
+    "levelCuts": [
+      7,
+      9,
+      11,
+      13
+    ],
+    "levelWeights": [
+      1,
+      0.2,
+      1
+    ]
   },
   "economy": {
     "startBoxes": 10,
@@ -50,13 +68,13 @@
     "hintPackCost": 150,
     "hintsStart": 0,
     "hintIdleSeconds": 20.0,
-    "freeCollections": 2,
-    "collectionPrice": 1000,
+    "freeCollections": 1,
+    "collectionPrice": 500,
     "collectionPriceStep": 500,
     "perfectReward": 750,
     "expressAfterOrders": 10,
     "expressHours": 4,
-    "expressTime": 0.60000002384185791,
+    "expressTime": 0.3333,
     "expressReward": 400,
     "expressJackpot": 350,
     "giftReward": 250,
