@@ -1,5 +1,6 @@
 {
     "version": 21,
+    "currencyVersion": 1,
     "sourceBlob": "1af8727cb8fe1a5749641d5952990a39a4de9afd",
     "items": [
         {
@@ -8991,7 +8992,7 @@
             "wood": "#d6ada6",
             "c": "",
             "edge": "",
-            "price": 20
+            "price": 1000
         },
         {
             "id": "night",
@@ -9001,7 +9002,7 @@
             "wood": "#a7a7bd",
             "c": "",
             "edge": "",
-            "price": 30
+            "price": 1500
         }
     ],
     "skins": [
@@ -9023,7 +9024,7 @@
             "wood": "",
             "c": "#bfd2ae",
             "edge": "#8fa17e",
-            "price": 15
+            "price": 750
         },
         {
             "id": "berry",
@@ -9033,7 +9034,7 @@
             "wood": "",
             "c": "#dfb4c3",
             "edge": "#b18d9f",
-            "price": 20
+            "price": 1000
         }
     ]
 }
