@@ -1,0 +1,1489 @@
+{
+  "version": 1,
+  "names": [
+    {
+      "ru": "Эмма",
+      "en": "Emma"
+    },
+    {
+      "ru": "Лев",
+      "en": "Leo"
+    },
+    {
+      "ru": "София",
+      "en": "Sofia"
+    },
+    {
+      "ru": "Макс",
+      "en": "Max"
+    },
+    {
+      "ru": "Мия",
+      "en": "Mia"
+    },
+    {
+      "ru": "Анна",
+      "en": "Anna"
+    },
+    {
+      "ru": "Марк",
+      "en": "Mark"
+    },
+    {
+      "ru": "Алиса",
+      "en": "Alice"
+    },
+    {
+      "ru": "Тимур",
+      "en": "Timur"
+    },
+    {
+      "ru": "Ева",
+      "en": "Eva"
+    },
+    {
+      "ru": "Даниил",
+      "en": "Daniel"
+    },
+    {
+      "ru": "Полина",
+      "en": "Polina"
+    },
+    {
+      "ru": "Артём",
+      "en": "Artem"
+    },
+    {
+      "ru": "Вера",
+      "en": "Vera"
+    },
+    {
+      "ru": "Михаил",
+      "en": "Michael"
+    },
+    {
+      "ru": "Ника",
+      "en": "Nika"
+    },
+    {
+      "ru": "Роман",
+      "en": "Roman"
+    },
+    {
+      "ru": "Дарья",
+      "en": "Daria"
+    },
+    {
+      "ru": "Матвей",
+      "en": "Matthew"
+    },
+    {
+      "ru": "Лилия",
+      "en": "Lilia"
+    },
+    {
+      "ru": "Адам",
+      "en": "Adam"
+    },
+    {
+      "ru": "Ольга",
+      "en": "Olga"
+    },
+    {
+      "ru": "Илья",
+      "en": "Ilya"
+    },
+    {
+      "ru": "Юлия",
+      "en": "Julia"
+    },
+    {
+      "ru": "Давид",
+      "en": "David"
+    },
+    {
+      "ru": "Марта",
+      "en": "Martha"
+    },
+    {
+      "ru": "Алексей",
+      "en": "Alex"
+    },
+    {
+      "ru": "Таисия",
+      "en": "Taisia"
+    },
+    {
+      "ru": "Никита",
+      "en": "Nikita"
+    },
+    {
+      "ru": "Милана",
+      "en": "Milana"
+    },
+    {
+      "ru": "Оскар",
+      "en": "Oscar"
+    },
+    {
+      "ru": "Ирина",
+      "en": "Irina"
+    },
+    {
+      "ru": "Семён",
+      "en": "Simon"
+    },
+    {
+      "ru": "Кира",
+      "en": "Kira"
+    },
+    {
+      "ru": "Артур",
+      "en": "Arthur"
+    },
+    {
+      "ru": "Наталья",
+      "en": "Natalia"
+    },
+    {
+      "ru": "Павел",
+      "en": "Paul"
+    },
+    {
+      "ru": "Злата",
+      "en": "Zlata"
+    },
+    {
+      "ru": "Борис",
+      "en": "Boris"
+    },
+    {
+      "ru": "Лада",
+      "en": "Lada"
+    },
+    {
+      "ru": "Денис",
+      "en": "Denis"
+    },
+    {
+      "ru": "Элина",
+      "en": "Elina"
+    },
+    {
+      "ru": "Виктор",
+      "en": "Victor"
+    },
+    {
+      "ru": "Арина",
+      "en": "Arina"
+    },
+    {
+      "ru": "Глеб",
+      "en": "Gleb"
+    },
+    {
+      "ru": "Диана",
+      "en": "Diana"
+    },
+    {
+      "ru": "Пётр",
+      "en": "Peter"
+    },
+    {
+      "ru": "Варвара",
+      "en": "Barbara"
+    },
+    {
+      "ru": "Руслан",
+      "en": "Ruslan"
+    },
+    {
+      "ru": "Майя",
+      "en": "Maya"
+    },
+    {
+      "ru": "Фёдор",
+      "en": "Theodore"
+    },
+    {
+      "ru": "Яна",
+      "en": "Yana"
+    },
+    {
+      "ru": "Вадим",
+      "en": "Vadim"
+    },
+    {
+      "ru": "Елена",
+      "en": "Elena"
+    },
+    {
+      "ru": "Тихон",
+      "en": "Tikhon"
+    },
+    {
+      "ru": "Снежана",
+      "en": "Snezhana"
+    },
+    {
+      "ru": "Савелий",
+      "en": "Savely"
+    },
+    {
+      "ru": "Инна",
+      "en": "Inna"
+    },
+    {
+      "ru": "Андрей",
+      "en": "Andrew"
+    },
+    {
+      "ru": "Рада",
+      "en": "Rada"
+    },
+    {
+      "ru": "Егор",
+      "en": "Egor"
+    },
+    {
+      "ru": "Тамара",
+      "en": "Tamara"
+    },
+    {
+      "ru": "Степан",
+      "en": "Stephen"
+    },
+    {
+      "ru": "Василиса",
+      "en": "Vasilisa"
+    },
+    {
+      "ru": "Алан",
+      "en": "Alan"
+    },
+    {
+      "ru": "Светлана",
+      "en": "Svetlana"
+    },
+    {
+      "ru": "Кирилл",
+      "en": "Kirill"
+    },
+    {
+      "ru": "Лариса",
+      "en": "Larisa"
+    },
+    {
+      "ru": "Антон",
+      "en": "Anton"
+    },
+    {
+      "ru": "Агата",
+      "en": "Agatha"
+    },
+    {
+      "ru": "Георгий",
+      "en": "George"
+    },
+    {
+      "ru": "Марина",
+      "en": "Marina"
+    },
+    {
+      "ru": "Олег",
+      "en": "Oleg"
+    },
+    {
+      "ru": "Аделина",
+      "en": "Adelina"
+    },
+    {
+      "ru": "Сергей",
+      "en": "Sergei"
+    },
+    {
+      "ru": "Лидия",
+      "en": "Lydia"
+    },
+    {
+      "ru": "Ярослав",
+      "en": "Yaroslav"
+    },
+    {
+      "ru": "Эльза",
+      "en": "Elsa"
+    },
+    {
+      "ru": "Валерий",
+      "en": "Valery"
+    },
+    {
+      "ru": "Серафима",
+      "en": "Serafima"
+    },
+    {
+      "ru": "Дамир",
+      "en": "Damir"
+    },
+    {
+      "ru": "Людмила",
+      "en": "Ludmila"
+    },
+    {
+      "ru": "Виталий",
+      "en": "Vitaly"
+    },
+    {
+      "ru": "Ася",
+      "en": "Asya"
+    },
+    {
+      "ru": "Вячеслав",
+      "en": "Vyacheslav"
+    },
+    {
+      "ru": "Александра",
+      "en": "Alexandra"
+    },
+    {
+      "ru": "Станислав",
+      "en": "Stanislav"
+    },
+    {
+      "ru": "Есения",
+      "en": "Yesenia"
+    },
+    {
+      "ru": "Назар",
+      "en": "Nazar"
+    },
+    {
+      "ru": "Татьяна",
+      "en": "Tatiana"
+    },
+    {
+      "ru": "Василий",
+      "en": "Vasily"
+    },
+    {
+      "ru": "Алёна",
+      "en": "Alena"
+    },
+    {
+      "ru": "Филипп",
+      "en": "Philip"
+    },
+    {
+      "ru": "Маргарита",
+      "en": "Margarita"
+    },
+    {
+      "ru": "Демид",
+      "en": "Demid"
+    },
+    {
+      "ru": "Леся",
+      "en": "Lesya"
+    },
+    {
+      "ru": "Гордей",
+      "en": "Gordey"
+    },
+    {
+      "ru": "Екатерина",
+      "en": "Katherine"
+    },
+    {
+      "ru": "Роберт",
+      "en": "Robert"
+    },
+    {
+      "ru": "Амалия",
+      "en": "Amalia"
+    },
+    {
+      "ru": "Дмитрий",
+      "en": "Dmitry"
+    },
+    {
+      "ru": "Ульяна",
+      "en": "Ulyana"
+    },
+    {
+      "ru": "Эмиль",
+      "en": "Emil"
+    },
+    {
+      "ru": "Любовь",
+      "en": "Lyubov"
+    },
+    {
+      "ru": "Леонид",
+      "en": "Leonid"
+    },
+    {
+      "ru": "Виола",
+      "en": "Viola"
+    },
+    {
+      "ru": "Захар",
+      "en": "Zakhar"
+    },
+    {
+      "ru": "Валерия",
+      "en": "Valeria"
+    },
+    {
+      "ru": "Мирон",
+      "en": "Miron"
+    },
+    {
+      "ru": "Ангелина",
+      "en": "Angelina"
+    },
+    {
+      "ru": "Игнат",
+      "en": "Ignat"
+    },
+    {
+      "ru": "Раиса",
+      "en": "Raisa"
+    },
+    {
+      "ru": "Натан",
+      "en": "Nathan"
+    },
+    {
+      "ru": "Лина",
+      "en": "Lina"
+    },
+    {
+      "ru": "Святослав",
+      "en": "Svyatoslav"
+    },
+    {
+      "ru": "Жанна",
+      "en": "Zhanna"
+    },
+    {
+      "ru": "Герман",
+      "en": "Herman"
+    },
+    {
+      "ru": "Аксинья",
+      "en": "Aksinya"
+    },
+    {
+      "ru": "Соломон",
+      "en": "Solomon"
+    },
+    {
+      "ru": "Марьяна",
+      "en": "Maryana"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "perfect.00",
+      "group": "perfect",
+      "ru": "Всё на месте и так аккуратно! Спасибо 💛",
+      "en": "Everything is here and so neatly packed! Thank you 💛"
+    },
+    {
+      "id": "perfect.01",
+      "group": "perfect",
+      "ru": "Открывать такую посылку — одно удовольствие 😊",
+      "en": "Such a lovely parcel to open 😊"
+    },
+    {
+      "id": "perfect.02",
+      "group": "perfect",
+      "ru": "Коробочка порадовала. Всё дошло, ничего не забыли!",
+      "en": "A happy little parcel. Everything arrived, nothing left out!"
+    },
+    {
+      "id": "perfect.03",
+      "group": "perfect",
+      "ru": "Вот это забота о заказе 🥰",
+      "en": "Now that's a parcel packed with care 🥰"
+    },
+    {
+      "id": "perfect.04",
+      "group": "perfect",
+      "ru": "Всё сложено с душой. Очень приятно 🌿",
+      "en": "Packed with such care. A lovely little treat 🌿"
+    },
+    {
+      "id": "perfect.05",
+      "group": "perfect",
+      "ru": "Спасибо за аккуратность! Сразу видно заботу.",
+      "en": "Thank you for packing everything so carefully!"
+    },
+    {
+      "id": "perfect.06",
+      "group": "perfect",
+      "ru": "Распаковывать было даже жалко — так красиво 😊",
+      "en": "Almost too pretty to unpack 😊"
+    },
+    {
+      "id": "perfect.07",
+      "group": "perfect",
+      "ru": "Весь заказ на месте. Спасибо за маленькую радость 💛",
+      "en": "Everything is here. Thank you for a little moment of joy 💛"
+    },
+    {
+      "id": "perfect.08",
+      "group": "perfect",
+      "ru": "Как же приятно получать такие коробочки 📦",
+      "en": "Parcels like this make my day 📦"
+    },
+    {
+      "id": "perfect.09",
+      "group": "perfect",
+      "ru": "Всё замечательно, посылка подняла настроение!",
+      "en": "Everything is lovely. This parcel brightened my day!"
+    },
+    {
+      "id": "perfect.10",
+      "group": "perfect",
+      "ru": "Ни одной забытой мелочи. Спасибо ✨",
+      "en": "Not a single little thing forgotten. Thank you ✨"
+    },
+    {
+      "id": "perfect.11",
+      "group": "perfect",
+      "ru": "Всё аккуратненько, как я люблю 💛",
+      "en": "Everything so neat, just how I like it 💛"
+    },
+    {
+      "id": "perfect.12",
+      "group": "perfect",
+      "ru": "Посылка уже дома. Всё на месте, всё радует 😊",
+      "en": "My parcel is here. Everything accounted for, all smiles 😊"
+    },
+    {
+      "id": "perfect.13",
+      "group": "perfect",
+      "ru": "С такой упаковкой и распаковка в радость.",
+      "en": "Careful packing makes unpacking a joy too."
+    },
+    {
+      "id": "perfect.14",
+      "group": "perfect",
+      "ru": "Приятно, когда о мелочах тоже помнят 🌿",
+      "en": "It's lovely when the little things matter too 🌿"
+    },
+    {
+      "id": "perfect.15",
+      "group": "perfect",
+      "ru": "Спасибо, всё как надо! Загляну ещё 😊",
+      "en": "Thank you, just right! I'll be back 😊"
+    },
+    {
+      "id": "perfect.16",
+      "group": "perfect",
+      "ru": "Все мои находки приехали вместе. Ура 💛",
+      "en": "All my little finds arrived together. Hooray 💛"
+    },
+    {
+      "id": "perfect.17",
+      "group": "perfect",
+      "ru": "Аккуратно и без суеты. Очень довольны!",
+      "en": "Neat and nicely done. We're delighted!"
+    },
+    {
+      "id": "perfect.18",
+      "group": "perfect",
+      "ru": "Открыли коробочку — и сразу улыбнулись 🥰",
+      "en": "Opened the box and couldn't help smiling 🥰"
+    },
+    {
+      "id": "perfect.19",
+      "group": "perfect",
+      "ru": "Всё в порядке. Отдельное спасибо за упаковку!",
+      "en": "Everything is just right. Extra thanks for the packing!"
+    },
+    {
+      "id": "complete.00",
+      "group": "complete",
+      "ru": "Всё приехало, спасибо 🙂",
+      "en": "Everything arrived, thank you 🙂"
+    },
+    {
+      "id": "complete.01",
+      "group": "complete",
+      "ru": "В коробке всё на месте. Можно выдохнуть.",
+      "en": "Everything is in the box. A little sigh of relief."
+    },
+    {
+      "id": "complete.02",
+      "group": "complete",
+      "ru": "Хорошая посылка, всё аккуратно. Чуть бы побыстрее 😊",
+      "en": "A lovely neat parcel. A little quicker next time would be nice 😊"
+    },
+    {
+      "id": "complete.03",
+      "group": "complete",
+      "ru": "Дождались коробочки, ничего не забыли 💛",
+      "en": "Our parcel is here, and nothing was left behind 💛"
+    },
+    {
+      "id": "complete.04",
+      "group": "complete",
+      "ru": "Спасибо! Заказ полный, это главное.",
+      "en": "Thank you! Everything is here, that's what matters."
+    },
+    {
+      "id": "complete.05",
+      "group": "complete",
+      "ru": "Всё на месте, упаковка порадовала 🌿",
+      "en": "Everything accounted for, and lovely packing too 🌿"
+    },
+    {
+      "id": "complete.06",
+      "group": "complete",
+      "ru": "Немного подождали, зато всё приехало вместе.",
+      "en": "A little wait, but everything arrived together."
+    },
+    {
+      "id": "complete.07",
+      "group": "complete",
+      "ru": "Коробочка добралась, всё внутри. Спасибо 🙂",
+      "en": "The parcel made it, everything inside. Thank you 🙂"
+    },
+    {
+      "id": "complete.08",
+      "group": "complete",
+      "ru": "В целом всё хорошо. Все вещи на месте.",
+      "en": "All good overall. Every item is here."
+    },
+    {
+      "id": "complete.09",
+      "group": "complete",
+      "ru": "Распаковали — ничего не забыто 😊",
+      "en": "Unpacked it all, nothing forgotten 😊"
+    },
+    {
+      "id": "complete.10",
+      "group": "complete",
+      "ru": "Заказ получили. Спасибо за аккуратность!",
+      "en": "Parcel received. Thank you for the care!"
+    },
+    {
+      "id": "complete.11",
+      "group": "complete",
+      "ru": "Чуть дольше, чем хотелось, но посылка радует 💛",
+      "en": "A little longer than hoped, but a lovely parcel 💛"
+    },
+    {
+      "id": "complete.12",
+      "group": "complete",
+      "ru": "Все мелочи доехали. Хорошо упаковано.",
+      "en": "All the little bits arrived. Nicely packed."
+    },
+    {
+      "id": "complete.13",
+      "group": "complete",
+      "ru": "Спасибо, всё нашлось в коробке 📦",
+      "en": "Thank you, everything was in the box 📦"
+    },
+    {
+      "id": "complete.14",
+      "group": "complete",
+      "ru": "Не сразу, но дождались. С заказом всё хорошо 🙂",
+      "en": "It took a little while. Everything is fine with the order 🙂"
+    },
+    {
+      "id": "complete.15",
+      "group": "complete",
+      "ru": "Коробочку открыли с удовольствием. Всё на месте!",
+      "en": "A lovely box to open. Everything is here!"
+    },
+    {
+      "id": "slow.00",
+      "group": "slow",
+      "ru": "Всё на месте, но ждать пришлось дольше, чем хотелось 🙂",
+      "en": "Everything is here, though the wait was longer than hoped 🙂"
+    },
+    {
+      "id": "slow.01",
+      "group": "slow",
+      "ru": "Заказ полный, спасибо. Только ожидание затянулось.",
+      "en": "Everything arrived, thank you. The wait was a bit long."
+    },
+    {
+      "id": "slow.02",
+      "group": "slow",
+      "ru": "Дождались наконец нашей коробочки 📦 Внутри всё есть.",
+      "en": "Our parcel is finally here 📦 Everything is inside."
+    },
+    {
+      "id": "slow.03",
+      "group": "slow",
+      "ru": "С вещами всё хорошо. В следующий раз хочется побыстрее.",
+      "en": "The items are all fine. A little quicker next time, please."
+    },
+    {
+      "id": "slow.04",
+      "group": "slow",
+      "ru": "Спасибо, ничего не забыли. Но посылку очень ждали.",
+      "en": "Thank you for remembering everything. It was quite a wait."
+    },
+    {
+      "id": "slow.05",
+      "group": "slow",
+      "ru": "Всё приехало вместе, просто позже, чем надеялись 😕",
+      "en": "Everything arrived together, just later than hoped 😕"
+    },
+    {
+      "id": "slow.06",
+      "group": "slow",
+      "ru": "Коробочка хорошая, ожидание немного огорчило.",
+      "en": "A lovely parcel, though the waiting was disappointing."
+    },
+    {
+      "id": "slow.07",
+      "group": "slow",
+      "ru": "Посылка порадовала, но мы уже заждались 🙂",
+      "en": "A happy parcel, but we were really waiting for it 🙂"
+    },
+    {
+      "id": "slow.08",
+      "group": "slow",
+      "ru": "Упаковано аккуратно. Жаль, так долго ждали отправки.",
+      "en": "Carefully packed. A shame the dispatch took so long."
+    },
+    {
+      "id": "slow.09",
+      "group": "slow",
+      "ru": "Всё получили. Спасибо, что ничего не потерялось по дороге.",
+      "en": "Everything received. Glad nothing was left behind."
+    },
+    {
+      "id": "slow.10",
+      "group": "slow",
+      "ru": "Все вещи на месте, а вот терпение почти закончилось 😕",
+      "en": "All the items are here. Our patience nearly ran out 😕"
+    },
+    {
+      "id": "slow.11",
+      "group": "slow",
+      "ru": "Посылку дождались. Надеемся, дальше будет побыстрее 🌿",
+      "en": "Our parcel is here. Hopefully a little quicker next time 🌿"
+    },
+    {
+      "id": "missingOne.00",
+      "group": "missingOne",
+      "ru": "Всё аккуратно, но {0} в коробке не оказалось 😔",
+      "en": "Neatly packed, but I couldn't find {0} in the box 😔"
+    },
+    {
+      "id": "missingOne.01",
+      "group": "missingOne",
+      "ru": "Посылка пришла, а {0} нет. Немного обидно 😕",
+      "en": "The parcel arrived, but I couldn't find {0}. A little disappointed 😕"
+    },
+    {
+      "id": "missingOne.02",
+      "group": "missingOne",
+      "ru": "Кажется, {0} не хватает. А так ждали весь заказ.",
+      "en": "It seems {0} got left behind. We were looking forward to it all."
+    },
+    {
+      "id": "missingOne.03",
+      "group": "missingOne",
+      "ru": "Коробочка хорошая, только {0} не хватает.",
+      "en": "A lovely box, just missing {0}."
+    },
+    {
+      "id": "missingOne.04",
+      "group": "missingOne",
+      "ru": "Открыли посылку — {0} нет 😔 Проверьте, пожалуйста.",
+      "en": "Opened the parcel and couldn't find {0} 😔 Please check next time."
+    },
+    {
+      "id": "missingOne.05",
+      "group": "missingOne",
+      "ru": "Спасибо за посылку. Жаль, что без {0}.",
+      "en": "Thank you for the parcel. A shame it came without {0}."
+    },
+    {
+      "id": "missingOne.06",
+      "group": "missingOne",
+      "ru": "Вроде всё хорошо, но {0} всё-таки не нашлось 😕",
+      "en": "Almost right, but I still couldn't find {0} 😕"
+    },
+    {
+      "id": "missingOne.07",
+      "group": "missingOne",
+      "ru": "Очень ждали, а {0} не оказалось. Бывает, но грустно.",
+      "en": "We were looking forward to it, but couldn't find {0}. A little sad."
+    },
+    {
+      "id": "missingOne.08",
+      "group": "missingOne",
+      "ru": "В коробке не хватает {0}. Пожалуйста, будьте внимательнее 🌿",
+      "en": "The box is missing {0}. A little more care next time, please 🌿"
+    },
+    {
+      "id": "missingOne.09",
+      "group": "missingOne",
+      "ru": "Проверили всю коробку — {0} нет 😔",
+      "en": "Checked the whole box and couldn't find {0} 😔"
+    },
+    {
+      "id": "missingOne.10",
+      "group": "missingOne",
+      "ru": "Всё бы хорошо, только без {0} заказ уже не тот.",
+      "en": "It would have been lovely, but it feels incomplete without {0}."
+    },
+    {
+      "id": "missingOne.11",
+      "group": "missingOne",
+      "ru": "Наша посылка приехала без {0}. Как же так 😕",
+      "en": "Our parcel arrived without {0}. Such a shame 😕"
+    },
+    {
+      "id": "missingOne.12",
+      "group": "missingOne",
+      "ru": "С упаковкой всё хорошо, но {0} не положили.",
+      "en": "The packing is fine, but I couldn't find {0}."
+    },
+    {
+      "id": "missingOne.13",
+      "group": "missingOne",
+      "ru": "Одна мелочь потерялась: в коробке нет {0} 😔",
+      "en": "One little thing left behind: I couldn't find {0} in the box 😔"
+    },
+    {
+      "id": "missingOne.14",
+      "group": "missingOne",
+      "ru": "Заказ почти весь. Очень не хватает {0}.",
+      "en": "Almost everything is here. Really missing {0}."
+    },
+    {
+      "id": "missingOne.15",
+      "group": "missingOne",
+      "ru": "Ждали полную коробочку, а она без {0} 😕",
+      "en": "We hoped for the whole order, but it came without {0} 😕"
+    },
+    {
+      "id": "missingFew.00",
+      "group": "missingFew",
+      "ru": "В коробке не хватает {0} 😔 Остальное на месте.",
+      "en": "The box is missing {0} 😔 The rest is here."
+    },
+    {
+      "id": "missingFew.01",
+      "group": "missingFew",
+      "ru": "Всё аккуратно, но без {0} грустновато.",
+      "en": "Lovely packing, but a little sad without {0}."
+    },
+    {
+      "id": "missingFew.02",
+      "group": "missingFew",
+      "ru": "Проверили посылку — {0} нет. Пожалуйста, не забывайте мелочи 😕",
+      "en": "Checked the parcel and couldn't find {0}. Please don't forget the little things 😕"
+    },
+    {
+      "id": "missingFew.03",
+      "group": "missingFew",
+      "ru": "Коробочка приехала не со всем заказом. Нет {0}.",
+      "en": "The box arrived with only part of the order. Couldn't find {0}."
+    },
+    {
+      "id": "missingFew.04",
+      "group": "missingFew",
+      "ru": "Кажется, в коробке нет {0} 😔 А мы так ждали.",
+      "en": "It seems {0} got left behind 😔"
+    },
+    {
+      "id": "missingFew.05",
+      "group": "missingFew",
+      "ru": "Посылку получили, но очень не хватает {0}.",
+      "en": "Parcel received, but we're missing {0}."
+    },
+    {
+      "id": "missingFew.06",
+      "group": "missingFew",
+      "ru": "Весь заказ очень ждали. Жаль, что он без {0} 😕",
+      "en": "We were looking forward to it all. A shame it came without {0} 😕"
+    },
+    {
+      "id": "missingFew.07",
+      "group": "missingFew",
+      "ru": "Спасибо за коробочку. Только {0} в ней не нашлось.",
+      "en": "Thank you for the box. Just couldn't find {0} inside."
+    },
+    {
+      "id": "missingFew.08",
+      "group": "missingFew",
+      "ru": "Не всё добралось до коробки: нет {0}.",
+      "en": "Not everything made it into the box: couldn't find {0}."
+    },
+    {
+      "id": "missingFew.09",
+      "group": "missingFew",
+      "ru": "Упаковано хорошо, а вот {0} не хватает 😔",
+      "en": "Nicely packed, but missing {0} 😔"
+    },
+    {
+      "id": "missingFew.10",
+      "group": "missingFew",
+      "ru": "Нашлись не все вещи. В коробке нет {0}.",
+      "en": "Not every item was there. Couldn't find {0} in the box."
+    },
+    {
+      "id": "missingFew.11",
+      "group": "missingFew",
+      "ru": "Открыли посылку с радостью, но {0} не оказалось 😕",
+      "en": "We were excited to open the parcel, but couldn't find {0} 😕"
+    },
+    {
+      "id": "missingMany.00",
+      "group": "missingMany",
+      "ru": "В коробке только часть заказа 😔 Так ждали все вещи вместе.",
+      "en": "Only part of the order was in the box 😔 We hoped for everything together."
+    },
+    {
+      "id": "missingMany.01",
+      "group": "missingMany",
+      "ru": "Посылка приехала, но многое забыли положить. Очень жаль.",
+      "en": "The parcel arrived, but quite a few things were left out. Such a shame."
+    },
+    {
+      "id": "missingMany.02",
+      "group": "missingMany",
+      "ru": "Кажется, наша коробочка отправилась слишком рано 😕 Не всё внутри.",
+      "en": "Our little box seems to have left too soon 😕 Not everything is inside."
+    },
+    {
+      "id": "missingMany.03",
+      "group": "missingMany",
+      "ru": "Заказ получился неполным. Пожалуйста, проверьте его внимательнее.",
+      "en": "Our order was incomplete. Please check a little more carefully."
+    },
+    {
+      "id": "missingMany.04",
+      "group": "missingMany",
+      "ru": "Коробочку открыли, а половину радости не положили 😔",
+      "en": "We opened the box, but some of the joy was missing 😔"
+    },
+    {
+      "id": "missingMany.05",
+      "group": "missingMany",
+      "ru": "Красиво упаковано, только много вещей не хватает.",
+      "en": "Nicely packed, just missing quite a few things."
+    },
+    {
+      "id": "missingMany.06",
+      "group": "missingMany",
+      "ru": "Ждали весь заказ, а приехала только часть 😕",
+      "en": "We were hoping for everything, but only part arrived 😕"
+    },
+    {
+      "id": "missingMany.07",
+      "group": "missingMany",
+      "ru": "Посылка есть, а многих наших вещей в ней нет. Обидно.",
+      "en": "The parcel is here, but many of our items aren't. Disappointing."
+    },
+    {
+      "id": "missingMany.08",
+      "group": "missingMany",
+      "ru": "Не всё нашлось в коробке. В следующий раз не забывайте нас 😔",
+      "en": "Not everything was in the box. Please remember the rest next time 😔"
+    },
+    {
+      "id": "missingMany.09",
+      "group": "missingMany",
+      "ru": "Спасибо за отправку, но заказ далеко не весь.",
+      "en": "Thank you for sending it, but a lot of the order is missing."
+    },
+    {
+      "id": "missingMany.10",
+      "group": "missingMany",
+      "ru": "Нашей коробочке явно чего-то не хватает 😕 И не одной мелочи.",
+      "en": "Our box is missing a few things 😕 More than just one little item."
+    },
+    {
+      "id": "missingMany.11",
+      "group": "missingMany",
+      "ru": "Так хотелось получить всё вместе. Пока только часть заказа.",
+      "en": "We really wanted everything together. Only part of the order this time."
+    },
+    {
+      "id": "empty.00",
+      "group": "empty",
+      "ru": "Открыли коробочку, а внутри пусто 😔 Кажется, вещи забыли положить.",
+      "en": "Opened the box and it was empty 😔 The items seem to have been left behind."
+    },
+    {
+      "id": "empty.01",
+      "group": "empty",
+      "ru": "Коробка приехала без заказа. Пожалуйста, проверьте 😕",
+      "en": "The box arrived without the order. Please check 😕"
+    },
+    {
+      "id": "empty.02",
+      "group": "empty",
+      "ru": "Посылка есть, а наших вещей нет. Очень грустная распаковка.",
+      "en": "The parcel is here, but none of our items. A sad little unboxing."
+    },
+    {
+      "id": "empty.03",
+      "group": "empty",
+      "ru": "Так ждали эту коробочку, а она оказалась пустой 😔",
+      "en": "We were so looking forward to this box, but it was empty 😔"
+    },
+    {
+      "id": "empty.04",
+      "group": "empty",
+      "ru": "Кажется, отправили одну упаковку. Вещей внутри не нашлось.",
+      "en": "It seems only the packaging was sent. No items inside."
+    },
+    {
+      "id": "empty.05",
+      "group": "empty",
+      "ru": "Ни одной вещи в коробке 😕 Надеемся, в следующий раз всё получится.",
+      "en": "Not one item in the box 😕 Hopefully next time goes better."
+    },
+    {
+      "id": "empty.06",
+      "group": "empty",
+      "ru": "Коробочка аккуратная, только совсем пустая. Обидно.",
+      "en": "A neat little box, just completely empty. Disappointing."
+    },
+    {
+      "id": "empty.07",
+      "group": "empty",
+      "ru": "Открываем посылку — а заказа внутри нет 😔",
+      "en": "Opened the parcel and there was no order inside 😔"
+    },
+    {
+      "id": "timeout.00",
+      "group": "timeout",
+      "ru": "Так и не дождались отправки 😔 Очень ждали нашу посылку.",
+      "en": "We never got to see our parcel sent 😔 We were looking forward to it."
+    },
+    {
+      "id": "timeout.01",
+      "group": "timeout",
+      "ru": "Заказ пока не отправили. Жаль, уже хотелось распаковывать.",
+      "en": "Our order wasn't sent. A shame, we were ready to unpack it."
+    },
+    {
+      "id": "timeout.02",
+      "group": "timeout",
+      "ru": "Наша коробочка так и осталась ждать 😕 Надеемся на следующий раз.",
+      "en": "Our little box was left waiting 😕 Hopefully next time."
+    },
+    {
+      "id": "timeout.03",
+      "group": "timeout",
+      "ru": "Посылку очень ждали, но отправки не случилось.",
+      "en": "We were looking forward to our parcel, but it wasn't sent."
+    },
+    {
+      "id": "timeout.04",
+      "group": "timeout",
+      "ru": "Кажется, про наш заказ забыли 😔",
+      "en": "It feels like our order got forgotten 😔"
+    },
+    {
+      "id": "timeout.05",
+      "group": "timeout",
+      "ru": "До отправки дело не дошло. А мы уже ждали коробочку.",
+      "en": "It didn't make it to dispatch. We were already waiting for our box."
+    },
+    {
+      "id": "timeout.06",
+      "group": "timeout",
+      "ru": "Ничего не отправили 😕 Попробуем в другой раз.",
+      "en": "Nothing was sent 😕 We'll try another time."
+    },
+    {
+      "id": "timeout.07",
+      "group": "timeout",
+      "ru": "Очень хотелось получить заказ. Пока без посылки 😔",
+      "en": "We really wanted our order. No parcel this time 😔"
+    },
+    {
+      "id": "timeout.08",
+      "group": "timeout",
+      "ru": "Коробочка к нам не отправилась. Немного расстроились.",
+      "en": "Our little box wasn't sent. A little disappointed."
+    },
+    {
+      "id": "timeout.09",
+      "group": "timeout",
+      "ru": "Подождали, но заказ так и не отправили. Жаль.",
+      "en": "We waited, but the order never got sent. Such a shame."
+    }
+  ],
+  "itemForms": [
+    {
+      "id": "phone",
+      "ruGenitive": "телефона"
+    },
+    {
+      "id": "buds",
+      "ruGenitive": "наушников"
+    },
+    {
+      "id": "watch",
+      "ruGenitive": "часов"
+    },
+    {
+      "id": "power",
+      "ruGenitive": "пауэрбанка"
+    },
+    {
+      "id": "lip",
+      "ruGenitive": "помады"
+    },
+    {
+      "id": "cream",
+      "ruGenitive": "крема"
+    },
+    {
+      "id": "perfume",
+      "ruGenitive": "духов"
+    },
+    {
+      "id": "palette",
+      "ruGenitive": "палетки"
+    },
+    {
+      "id": "book",
+      "ruGenitive": "блокнота"
+    },
+    {
+      "id": "pencil",
+      "ruGenitive": "карандашей"
+    },
+    {
+      "id": "eraser",
+      "ruGenitive": "ластика"
+    },
+    {
+      "id": "tape",
+      "ruGenitive": "скотча"
+    },
+    {
+      "id": "mug",
+      "ruGenitive": "кружки"
+    },
+    {
+      "id": "soap",
+      "ruGenitive": "мыла"
+    },
+    {
+      "id": "candle",
+      "ruGenitive": "свечи"
+    },
+    {
+      "id": "towel",
+      "ruGenitive": "полотенца"
+    },
+    {
+      "id": "toy",
+      "ruGenitive": "мишки"
+    },
+    {
+      "id": "ball",
+      "ruGenitive": "мяча"
+    },
+    {
+      "id": "duck",
+      "ruGenitive": "уточки"
+    },
+    {
+      "id": "blocks",
+      "ruGenitive": "конструктора"
+    },
+    {
+      "id": "headset",
+      "ruGenitive": "игровой гарнитуры"
+    },
+    {
+      "id": "controller",
+      "ruGenitive": "геймпада"
+    },
+    {
+      "id": "keyboard",
+      "ruGenitive": "клавиатуры"
+    },
+    {
+      "id": "dryer",
+      "ruGenitive": "фена"
+    },
+    {
+      "id": "lamp",
+      "ruGenitive": "лампы"
+    },
+    {
+      "id": "pillow",
+      "ruGenitive": "подушки для шеи"
+    },
+    {
+      "id": "brush",
+      "ruGenitive": "щётки"
+    },
+    {
+      "id": "scarf",
+      "ruGenitive": "шарфа"
+    },
+    {
+      "id": "plate",
+      "ruGenitive": "тарелки"
+    },
+    {
+      "id": "bowl",
+      "ruGenitive": "миски"
+    },
+    {
+      "id": "spatula",
+      "ruGenitive": "лопатки"
+    },
+    {
+      "id": "whisk",
+      "ruGenitive": "венчика"
+    },
+    {
+      "id": "grater",
+      "ruGenitive": "тёрки"
+    },
+    {
+      "id": "pan",
+      "ruGenitive": "сковороды"
+    },
+    {
+      "id": "cutboard",
+      "ruGenitive": "разделочной доски"
+    },
+    {
+      "id": "kettle",
+      "ruGenitive": "чайника"
+    },
+    {
+      "id": "colander",
+      "ruGenitive": "дуршлага"
+    },
+    {
+      "id": "seeds",
+      "ruGenitive": "пакетика семян"
+    },
+    {
+      "id": "gardenGloves",
+      "ruGenitive": "садовых перчаток"
+    },
+    {
+      "id": "flowerpot",
+      "ruGenitive": "цветочного горшка"
+    },
+    {
+      "id": "wateringcan",
+      "ruGenitive": "лейки"
+    },
+    {
+      "id": "trowel",
+      "ruGenitive": "садового совка"
+    },
+    {
+      "id": "pruner",
+      "ruGenitive": "секатора"
+    },
+    {
+      "id": "rake",
+      "ruGenitive": "грабелек"
+    },
+    {
+      "id": "sprayer",
+      "ruGenitive": "опрыскивателя"
+    },
+    {
+      "id": "succulent",
+      "ruGenitive": "суккулента"
+    },
+    {
+      "id": "chocolate",
+      "ruGenitive": "шоколада"
+    },
+    {
+      "id": "cookie",
+      "ruGenitive": "печенья"
+    },
+    {
+      "id": "donut",
+      "ruGenitive": "пончика"
+    },
+    {
+      "id": "cake",
+      "ruGenitive": "кусочка торта"
+    },
+    {
+      "id": "jam",
+      "ruGenitive": "баночки варенья"
+    },
+    {
+      "id": "macaron",
+      "ruGenitive": "макарона"
+    },
+    {
+      "id": "wafer",
+      "ruGenitive": "вафли"
+    },
+    {
+      "id": "candycane",
+      "ruGenitive": "леденца"
+    },
+    {
+      "id": "cupcake",
+      "ruGenitive": "капкейка"
+    },
+    {
+      "id": "passport",
+      "ruGenitive": "паспорта"
+    },
+    {
+      "id": "suitcase",
+      "ruGenitive": "чемодана"
+    },
+    {
+      "id": "sunglasses",
+      "ruGenitive": "солнечных очков"
+    },
+    {
+      "id": "camera",
+      "ruGenitive": "фотоаппарата"
+    },
+    {
+      "id": "bagtag",
+      "ruGenitive": "багажной бирки"
+    },
+    {
+      "id": "travelbottle",
+      "ruGenitive": "дорожного флакона"
+    },
+    {
+      "id": "map",
+      "ruGenitive": "карты"
+    },
+    {
+      "id": "compass",
+      "ruGenitive": "компаса"
+    },
+    {
+      "id": "umbrella",
+      "ruGenitive": "зонта"
+    },
+    {
+      "id": "tee",
+      "ruGenitive": "футболки"
+    },
+    {
+      "id": "jeans",
+      "ruGenitive": "джинсов"
+    },
+    {
+      "id": "socks",
+      "ruGenitive": "носков"
+    },
+    {
+      "id": "hat",
+      "ruGenitive": "шапки"
+    },
+    {
+      "id": "belt",
+      "ruGenitive": "ремня"
+    },
+    {
+      "id": "shoes",
+      "ruGenitive": "обуви"
+    },
+    {
+      "id": "sweater",
+      "ruGenitive": "свитера"
+    },
+    {
+      "id": "mittens",
+      "ruGenitive": "варежек"
+    },
+    {
+      "id": "guitar",
+      "ruGenitive": "гитары"
+    },
+    {
+      "id": "harmonica",
+      "ruGenitive": "губной гармошки"
+    },
+    {
+      "id": "drum",
+      "ruGenitive": "барабана"
+    },
+    {
+      "id": "mic",
+      "ruGenitive": "микрофона"
+    },
+    {
+      "id": "tambourine",
+      "ruGenitive": "тамбурина"
+    },
+    {
+      "id": "shaker",
+      "ruGenitive": "шейкера"
+    },
+    {
+      "id": "synth",
+      "ruGenitive": "синтезатора"
+    },
+    {
+      "id": "record",
+      "ruGenitive": "виниловой пластинки"
+    },
+    {
+      "id": "rubik",
+      "ruGenitive": "кубика Рубика"
+    },
+    {
+      "id": "train",
+      "ruGenitive": "паровозика"
+    },
+    {
+      "id": "alarmclock",
+      "ruGenitive": "будильника"
+    },
+    {
+      "id": "photoframe",
+      "ruGenitive": "фоторамки"
+    },
+    {
+      "id": "tissues",
+      "ruGenitive": "салфеток"
+    },
+    {
+      "id": "glue",
+      "ruGenitive": "клея"
+    },
+    {
+      "id": "ruler",
+      "ruGenitive": "линейки"
+    },
+    {
+      "id": "scissors",
+      "ruGenitive": "ножниц"
+    },
+    {
+      "id": "car",
+      "ruGenitive": "машинки"
+    },
+    {
+      "id": "pyramid",
+      "ruGenitive": "пирамидки"
+    },
+    {
+      "id": "spintop",
+      "ruGenitive": "юлы"
+    }
+  ]
+}
