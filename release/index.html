@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cosy Packing — готовность к Google Play</title>
+<!--
+  ДЛЯ АГЕНТОВ (Claude, Codex). Это единственный источник правды по готовности к релизу.
+  Публикуется на https://fainter91.github.io/cosy-packing/release/ — после правки закоммитить и запушить только этот файл.
+  Править только JSON в блоке <script id="data"> ниже, вёрстку и код не трогать.
+  - Сделали задачу: "done": true. Шкала и проценты пересчитываются сами из задач.
+  - Новая задача: добавить объект в "tasks" (stage, area, who, w, text, при желании note и files).
+    w — вес задачи внутри направления (1 — обычная, 2–3 — крупная).
+  - Обновить "updated" (дата) и "version" при каждой правке.
+  - Решения владельца из этапа 0 также дописывать в GAME_KNOWLEDGE.md.
+  Файл должен остаться валидным JSON: двойные кавычки, без запятой после последнего элемента.
+-->
+<script type="application/json" id="data">
+{
+  "updated": "2026-12-17",
+  "version": "1.4.28 (versionCode 43)",
+  "areas": [
+    {"id": "game", "name": "Игра и контент"},
+    {"id": "quality", "name": "Техническое качество"},
+    {"id": "economy", "name": "Экономика"},
+    {"id": "liveops", "name": "Удалённая настройка и live-ops"},
+    {"id": "analytics", "name": "Аналитика и падения"},
+    {"id": "build", "name": "Сборка и подпись"},
+    {"id": "ads", "name": "Реклама"},
+    {"id": "iap", "name": "Покупки"},
+    {"id": "policy", "name": "Политики Play"},
+    {"id": "store", "name": "Магазин и выпуск"}
+  ],
+  "stages": [
+    {"id": "done", "name": "Уже сделано", "goal": "Основа, на которую опирается релиз."},
+    {"id": "s0", "name": "Этап 0. Решения владельца", "goal": "Блокируют остальное: от них зависят SDK, анкеты Play и правила рекламы."},
+    {"id": "s1", "name": "Этап 1. Сборка для закрытого теста", "goal": "Игра с текущими заглушками в закрытом тесте Play: идут обязательные 14 дней и первые отзывы."},
+    {"id": "s2", "name": "Этап 2. Монетизация", "goal": "Параллельно с тестом: реальная реклама, покупки и аналитика."},
+    {"id": "s3", "name": "Этап 3. Проверка на тесте", "goal": "Реальные телефоны, реальные показы и покупки, отзывы тестировщиков."},
+    {"id": "s4", "name": "Этап 4. Выпуск", "goal": "Страница в магазине и поэтапный выпуск."},
+    {"id": "s5", "name": "Этап 5. После выпуска", "goal": "Удержание на длинной дистанции."}
+  ],
+  "tasks": [
+    {"stage": "done", "area": "game", "who": "агент", "w": 3, "done": true, "text": "105 заказов, все решаемы (проверено автоматически)"},
+    {"stage": "done", "area": "game", "who": "агент", "w": 1, "done": true, "text": "Русский и английский языки"},
+    {"stage": "done", "area": "game", "who": "агент", "w": 1, "done": true, "text": "Отзывы и имена покупателей, редактируемые удалённо"},
+    {"stage": "done", "area": "game", "who": "агент", "w": 1, "done": true, "text": "Срочный и повторный заказ в главном меню"},
+    {"stage": "done", "area": "quality", "who": "агент", "w": 2, "done": true, "text": "132 EditMode-теста проходят"},
+    {"stage": "done", "area": "quality", "who": "агент", "w": 1, "done": true, "text": "Вёрстка проверена на 720×1280 и 1080×2520", "files": "Tools/check-*.cs"},
+    {"stage": "done", "area": "economy", "who": "агент", "w": 1, "done": true, "text": "Баланс 1.4.28: склад 20, +3 коробки за рекламу, полная оплата повторов"},
+    {"stage": "done", "area": "economy", "who": "агент", "w": 1, "done": true, "text": "Экономическая модель", "files": "Tools/economy-model.py"},
+    {"stage": "done", "area": "liveops", "who": "агент", "w": 1, "done": true, "text": "Удалённый config.json с проверкой значений", "files": "Runtime/Tuning.cs"},
+    {"stage": "done", "area": "liveops", "who": "агент", "w": 1, "done": true, "text": "Удалённый voices.json", "files": "Runtime/CustomerVoices.cs"},
+    {"stage": "done", "area": "analytics", "who": "агент", "w": 1, "done": true, "text": "События игры пишутся через Analytics.Track (пока в локальный лог)", "files": "Runtime/Analytics.cs"},
+    {"stage": "done", "area": "build", "who": "агент", "w": 1, "done": true, "text": "IL2CPP, ARM64, target SDK 36, пакет com.fainter91.cosypacking"},
+    {"stage": "done", "area": "ads", "who": "агент", "w": 1, "done": true, "text": "Все показы рекламы идут через одну точку ShowAd (заглушка)", "files": "Runtime/Client.Ads.cs"},
+    {"stage": "done", "area": "iap", "who": "агент", "w": 1, "done": true, "text": "Магазин и кнопки покупок (демо, без оплаты)", "files": "Runtime/Client.Shop.cs"},
+
+    {"stage": "s0", "area": "store", "who": "владелец", "w": 1, "done": false, "text": "Тип аккаунта разработчика: личный или организация", "note": "Новому личному аккаунту Google требует закрытый тест: 12+ тестировщиков, 14 дней. Сверить с Play Console."},
+    {"stage": "s0", "area": "policy", "who": "владелец", "w": 1, "done": true, "text": "Целевая аудитория: 13+, возрастной рейтинг 3+ (играть могут все)", "note": "Решение 17.12.2026: детская аудитория (программа Families) отложена — ограничивает рекламу и SDK. Риск: Google может счесть игру привлекательной для детей и запросить соответствие правилам Families."},
+    {"stage": "s0", "area": "ads", "who": "владелец", "w": 1, "done": false, "text": "Рекламная сеть: AdMob, Yandex Mobile Ads (RU/KZ) или медиация"},
+    {"stage": "s0", "area": "analytics", "who": "владелец", "w": 1, "done": false, "text": "SDK аналитики и падений: Firebase (Analytics + Crashlytics) или AppMetrica"},
+    {"stage": "s0", "area": "iap", "who": "владелец", "w": 1, "done": false, "text": "Цены: «Без рекламы», пакеты, расширение склада", "note": "Ориентиры — в плане монетизации."},
+    {"stage": "s0", "area": "policy", "who": "владелец", "w": 1, "done": false, "text": "Где разместить политику конфиденциальности (например, GitHub Pages проекта)"},
+
+    {"stage": "s1", "area": "build", "who": "владелец", "w": 1, "done": false, "text": "Создать релизный keystore и хранить вне репозитория", "note": "Агенты ключи не создают и не коммитят."},
+    {"stage": "s1", "area": "build", "who": "агент", "w": 2, "done": false, "text": "Отдельный метод релизной сборки: AAB, подпись из переменных окружения, без development-флагов", "files": "Assets/CosyPacking/Editor/PackingProject.cs", "note": "Debug-метод BuildAndroid не ломать. Сборку запускать только по команде владельца."},
+    {"stage": "s1", "area": "economy", "who": "агент", "w": 1, "done": false, "text": "Обновить удалённые config.json и CONFIG.md под 1.4.28: склад 20, adBoxes 3, replayFullPay, repeatHours, repeatAfterOrders"},
+    {"stage": "s1", "area": "analytics", "who": "агент", "w": 1, "done": false, "text": "Отчёты о падениях — минимум до закрытого теста"},
+    {"stage": "s1", "area": "policy", "who": "владелец", "w": 1, "done": false, "text": "Политика конфиденциальности: какие данные собирают игра, реклама и аналитика", "note": "Текст может подготовить агент, публикует владелец."},
+    {"stage": "s1", "area": "policy", "who": "владелец", "w": 1, "done": false, "text": "Play Console: анкета о данных (Data safety)"},
+    {"stage": "s1", "area": "policy", "who": "владелец", "w": 1, "done": false, "text": "Play Console: возрастной рейтинг (IARC) и целевая аудитория"},
+    {"stage": "s1", "area": "store", "who": "владелец", "w": 1, "done": false, "text": "Загрузить AAB в закрытый тест, пригласить тестировщиков, дать анкету «что понравилось / где бросили / что раздражало»"},
+
+    {"stage": "s2", "area": "ads", "who": "агент", "w": 2, "done": false, "text": "Рекламный SDK за ShowAd: rewarded (rewarded_boxes, rewarded_time, rewarded_double) и interstitial", "files": "Runtime/Client.Ads.cs", "note": "Заглушку оставить для редактора и WebGL."},
+    {"stage": "s2", "area": "ads", "who": "агент", "w": 1, "done": false, "text": "Окно согласия (Google UMP или аналог сети) до первой рекламы"},
+    {"stage": "s2", "area": "ads", "who": "владелец", "w": 1, "done": false, "text": "app-ads.txt на сайте разработчика"},
+    {"stage": "s2", "area": "iap", "who": "агент", "w": 2, "done": false, "text": "Play Billing (Unity IAP): «Без рекламы» (не расходуется), пакеты (расходуются), восстановление покупок", "files": "Runtime/Client.Shop.cs"},
+    {"stage": "s2", "area": "iap", "who": "агент", "w": 1, "done": false, "text": "Расширение склада: товар и поле настройки (сейчас вместимость всегда 20)", "files": "Runtime/Tuning.cs, Runtime/Campaign.cs"},
+    {"stage": "s2", "area": "iap", "who": "агент", "w": 1, "done": false, "text": "Стартовый набор — одноразовое предложение"},
+    {"stage": "s2", "area": "analytics", "who": "агент", "w": 1, "done": false, "text": "Подключить SDK аналитики внутри Analytics.Track, остальной код не трогать", "files": "Runtime/Analytics.cs"},
+    {"stage": "s2", "area": "quality", "who": "агент", "w": 1, "done": false, "text": "EditMode-тесты на новые правила и проверки Tools/check-*.cs для новых экранов"},
+
+    {"stage": "s3", "area": "quality", "who": "владелец", "w": 2, "done": false, "text": "2–3 реальных телефона, включая слабый (2–3 ГБ ОЗУ): FPS, загрузка, нагрев, перетяжка пальцем"},
+    {"stage": "s3", "area": "iap", "who": "владелец", "w": 1, "done": false, "text": "Реальные показы рекламы и тестовые покупки через тестовые аккаунты Play"},
+    {"stage": "s3", "area": "game", "who": "агент", "w": 1, "done": false, "text": "Свести отзывы тестировщиков, поправить начало игры и самые частые жалобы"},
+    {"stage": "s3", "area": "analytics", "who": "владелец", "w": 1, "done": false, "text": "Метрики теста: D1/D7, где бросают, реклама на игрока"},
+
+    {"stage": "s4", "area": "store", "who": "владелец", "w": 2, "done": false, "text": "Графика страницы: иконка 512×512, баннер 1024×500, 4–8 скриншотов, по желанию видео"},
+    {"stage": "s4", "area": "store", "who": "агент", "w": 1, "done": false, "text": "Тексты страницы RU/EN: короткое и полное описание"},
+    {"stage": "s4", "area": "store", "who": "владелец", "w": 1, "done": false, "text": "Поэтапный выпуск: 10–20% → 50% → 100%, следить за падениями и оценками"},
+    {"stage": "s4", "area": "store", "who": "владелец", "w": 1, "done": false, "text": "Небольшой платный тест трафика ($100–300): цена установки и D1"},
+
+    {"stage": "s5", "area": "game", "who": "агент", "w": 2, "done": false, "text": "Мета-слой (мастерская, декор) как главная трата монет"},
+    {"stage": "s5", "area": "economy", "who": "агент", "w": 1, "done": false, "text": "Кривая цены коллекций под длинную кампанию: плато или рост оплаты"},
+    {"stage": "s5", "area": "liveops", "who": "агент", "w": 1, "done": false, "text": "Удалённые события по датам (начало, конец)"},
+    {"stage": "s5", "area": "liveops", "who": "агент", "w": 1, "done": false, "text": "Новые главы раз в 2–4 недели через удалённую кампанию"},
+    {"stage": "s5", "area": "liveops", "who": "агент", "w": 1, "done": false, "text": "Сезонный пропуск"}
+  ]
+}
+</script>
+<style>
+  :root { --bg:#faf8f4; --card:#fff; --ink:#22201c; --quiet:#6f6a61; --line:#e7e2d8; --track:#efebe3;
+          --good:#5aa469; --mid:#c9a15f; --bad:#d4706a; --accent:#3d7ad6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1a18; --card:#242320; --ink:#eeeae3; --quiet:#a39d92; --line:#36342f; --track:#302e2a; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:18px; margin:32px 0 4px; }
+  .meta { color:var(--quiet); font-size:13px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin-top:20px; }
+  .total { display:flex; align-items:baseline; gap:12px; flex-wrap:wrap; }
+  .total > b { font-size:40px; line-height:1; }
+  .bar-row { display:grid; grid-template-columns:230px 1fr 48px; gap:12px; align-items:center; margin:8px 0; }
+  .bar-row .name { text-align:right; }
+  .track { height:16px; background:var(--track); border-radius:8px; overflow:hidden; }
+  .fill { height:100%; border-radius:8px; }
+  .pct { font-weight:600; font-variant-numeric:tabular-nums; }
+  .legend { color:var(--quiet); font-size:12px; margin-top:10px; }
+  .goal { color:var(--quiet); margin:0 0 8px; }
+  .stage-head { display:flex; justify-content:space-between; align-items:baseline; gap:12px; }
+  .count { color:var(--quiet); font-size:13px; white-space:nowrap; }
+  ul { list-style:none; padding:0; margin:0; }
+  li { display:grid; grid-template-columns:22px 1fr; gap:8px; padding:8px 0; border-top:1px solid var(--line); }
+  li:first-child { border-top:0; }
+  .box { width:16px; height:16px; margin-top:3px; border:1.5px solid var(--quiet); border-radius:4px; display:flex; align-items:center; justify-content:center; font-size:12px; color:#fff; }
+  li.done .box { background:var(--good); border-color:var(--good); }
+  li.done .text { color:var(--quiet); text-decoration:line-through; }
+  .tags { margin-top:2px; font-size:12px; color:var(--quiet); }
+  .tag { display:inline-block; padding:0 6px; border-radius:6px; background:var(--track); margin-right:6px; }
+  .tag.owner { background:color-mix(in srgb, var(--accent) 18%, transparent); color:var(--ink); }
+  .note { font-size:13px; color:var(--quiet); margin-top:2px; }
+  code { font-size:12px; background:var(--track); padding:1px 5px; border-radius:4px; }
+  details summary { cursor:pointer; color:var(--quiet); }
+  .err { color:var(--bad); font-weight:600; }
+  @media (max-width:600px) { .bar-row { grid-template-columns:1fr 44px; } .bar-row .name { grid-column:1 / -1; text-align:left; margin-bottom:-6px; } }
+</style>
+</head>
+<body>
+<main id="app"></main>
+<script>
+(function () {
+  const app = document.getElementById('app');
+  let data;
+  try { data = JSON.parse(document.getElementById('data').textContent); }
+  catch (e) { app.innerHTML = '<p class="err">Блок данных не читается как JSON: ' + e.message + '</p>'; return; }
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const w = t => t.w || 1;
+  const areas = data.areas.map(a => {
+    const ts = data.tasks.filter(t => t.area === a.id);
+    const all = ts.reduce((s, t) => s + w(t), 0), done = ts.filter(t => t.done).reduce((s, t) => s + w(t), 0);
+    return { ...a, pct: all ? Math.round(done / all * 100) : 0, open: ts.filter(t => !t.done).length };
+  });
+  const total = Math.round(areas.reduce((s, a) => s + a.pct, 0) / areas.length);
+  const color = p => p >= 70 ? 'var(--good)' : p >= 30 ? 'var(--mid)' : 'var(--bad)';
+  const areaName = id => (data.areas.find(a => a.id === id) || {name: id}).name;
+  const next = data.stages.find(s => s.id !== 'done' && data.tasks.some(t => t.stage === s.id && !t.done));
+
+  let html = '<h1>Cosy Packing — готовность к Google Play</h1>'
+    + '<div class="meta">Версия ' + esc(data.version) + ' · обновлено ' + esc(data.updated)
+    + ' · источник: <code>_pages_tmp/release/index.html</code></div>';
+
+  html += '<div class="card"><div class="total"><b>' + total + '%</b><span>общая готовность — среднее по '
+    + areas.length + ' направлениям, считается из отмеченных задач'
+    + (next ? '. Сейчас: <b>' + esc(next.name) + '</b>' : '') + '</span></div>';
+  areas.forEach(a => {
+    html += '<div class="bar-row"><div class="name">' + esc(a.name) + '</div>'
+      + '<div class="track" title="Открытых задач: ' + a.open + '"><div class="fill" style="width:' + Math.max(a.pct, 1)
+      + '%;background:' + color(a.pct) + '"></div></div><div class="pct">' + a.pct + '%</div></div>';
+  });
+  html += '<div class="legend">Зелёный ≥70%, жёлтый 30–69%, красный &lt;30%. Процент направления = вес сделанных задач / вес всех задач направления.</div></div>';
+
+  data.stages.forEach(s => {
+    const ts = data.tasks.filter(t => t.stage === s.id);
+    if (!ts.length) return;
+    const doneN = ts.filter(t => t.done).length;
+    const list = '<ul>' + ts.map(t => '<li class="' + (t.done ? 'done' : '') + '"><div class="box">' + (t.done ? '✓' : '') + '</div><div>'
+      + '<div class="text">' + esc(t.text) + '</div>'
+      + '<div class="tags"><span class="tag' + (t.who === 'владелец' ? ' owner' : '') + '">' + esc(t.who) + '</span>'
+      + '<span class="tag">' + esc(areaName(t.area)) + '</span>'
+      + (t.files ? '<code>' + esc(t.files) + '</code>' : '') + '</div>'
+      + (t.note ? '<div class="note">' + esc(t.note) + '</div>' : '') + '</div></li>').join('') + '</ul>';
+    const head = '<div class="stage-head"><h2>' + esc(s.name) + '</h2><span class="count">' + doneN + ' из ' + ts.length + '</span></div>'
+      + '<p class="goal">' + esc(s.goal) + '</p>';
+    html += s.id === 'done'
+      ? '<div class="card"><details><summary>' + esc(s.name) + ' — ' + ts.length + ' пунктов</summary>' + list + '</details></div>'
+      : '<div class="card">' + head + list + '</div>';
+  });
+
+  html += '<div class="card"><h2 style="margin-top:0">Правила для агентов</h2><ul>'
+    + ['Сделав задачу, поставить "done": true в блоке данных этого файла и обновить "updated". Шкала пересчитается сама.',
+       'Веб-сборку, сборку для Play и публикацию делать только по явной команде владельца.',
+       'Ключи, пароли и файлы конфигурации SDK с секретами не коммитить.',
+       'Версию менять только через PlayerSettings и записывать в CHANGELOG.md; решения владельца — в GAME_KNOWLEDGE.md.']
+      .map(r => '<li><div class="box"></div><div>' + esc(r) + '</div></li>').join('') + '</ul></div>';
+  app.innerHTML = html;
+})();
+</script>
+</body>
+</html>
