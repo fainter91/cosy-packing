@@ -3,35 +3,43 @@
   "names": [
     {
       "ru": "Эмма",
-      "en": "Emma"
+      "en": "Emma",
+      "neutral": true
     },
     {
       "ru": "Лео",
-      "en": "Leo"
+      "en": "Leo",
+      "neutral": true
     },
     {
       "ru": "София",
-      "en": "Sofia"
+      "en": "Sofia",
+      "neutral": true
     },
     {
       "ru": "Макс",
-      "en": "Max"
+      "en": "Max",
+      "neutral": true
     },
     {
       "ru": "Мия",
-      "en": "Mia"
+      "en": "Mia",
+      "neutral": true
     },
     {
       "ru": "Анна",
-      "en": "Anna"
+      "en": "Anna",
+      "neutral": true
     },
     {
       "ru": "Марк",
-      "en": "Mark"
+      "en": "Mark",
+      "neutral": true
     },
     {
       "ru": "Алиса",
-      "en": "Alice"
+      "en": "Alice",
+      "neutral": true
     },
     {
       "ru": "Тимур",
@@ -39,59 +47,73 @@
     },
     {
       "ru": "Ева",
-      "en": "Eva"
+      "en": "Eva",
+      "neutral": true
     },
     {
       "ru": "Даниэль",
-      "en": "Daniel"
+      "en": "Daniel",
+      "neutral": true
     },
     {
       "ru": "Адам",
-      "en": "Adam"
+      "en": "Adam",
+      "neutral": true
     },
     {
       "ru": "Давид",
-      "en": "David"
+      "en": "David",
+      "neutral": true
     },
     {
       "ru": "Оскар",
-      "en": "Oscar"
+      "en": "Oscar",
+      "neutral": true
     },
     {
       "ru": "Артур",
-      "en": "Arthur"
+      "en": "Arthur",
+      "neutral": true
     },
     {
       "ru": "Виктор",
-      "en": "Victor"
+      "en": "Victor",
+      "neutral": true
     },
     {
       "ru": "Диана",
-      "en": "Diana"
+      "en": "Diana",
+      "neutral": true
     },
     {
       "ru": "Майя",
-      "en": "Maya"
+      "en": "Maya",
+      "neutral": true
     },
     {
       "ru": "Лина",
-      "en": "Lina"
+      "en": "Lina",
+      "neutral": true
     },
     {
       "ru": "Натан",
-      "en": "Nathan"
+      "en": "Nathan",
+      "neutral": true
     },
     {
       "ru": "Роберт",
-      "en": "Robert"
+      "en": "Robert",
+      "neutral": true
     },
     {
       "ru": "Эмиль",
-      "en": "Emil"
+      "en": "Emil",
+      "neutral": true
     },
     {
       "ru": "Кира",
-      "en": "Kira"
+      "en": "Kira",
+      "neutral": true
     },
     {
       "ru": "Дамир",
@@ -227,19 +249,23 @@
     },
     {
       "ru": "Оливия",
-      "en": "Olivia"
+      "en": "Olivia",
+      "neutral": true
     },
     {
       "ru": "Ноа",
-      "en": "Noah"
+      "en": "Noah",
+      "neutral": true
     },
     {
       "ru": "Лукас",
-      "en": "Lucas"
+      "en": "Lucas",
+      "neutral": true
     },
     {
       "ru": "Хлоя",
-      "en": "Chloe"
+      "en": "Chloe",
+      "neutral": true
     },
     {
       "ru": "Матео",
@@ -247,7 +273,8 @@
     },
     {
       "ru": "Люсия",
-      "en": "Lucia"
+      "en": "Lucia",
+      "neutral": true
     },
     {
       "ru": "Изабелла",
@@ -255,19 +282,23 @@
     },
     {
       "ru": "Тео",
-      "en": "Theo"
+      "en": "Theo",
+      "neutral": true
     },
     {
       "ru": "Хьюго",
-      "en": "Hugo"
+      "en": "Hugo",
+      "neutral": true
     },
     {
       "ru": "Луна",
-      "en": "Luna"
+      "en": "Luna",
+      "neutral": true
     },
     {
       "ru": "Нора",
-      "en": "Nora"
+      "en": "Nora",
+      "neutral": true
     },
     {
       "ru": "Финн",
@@ -279,7 +310,8 @@
     },
     {
       "ru": "Сэм",
-      "en": "Sam"
+      "en": "Sam",
+      "neutral": true
     },
     {
       "ru": "Хана",
@@ -343,35 +375,43 @@
     },
     {
       "ru": "Кай",
-      "en": "Kai"
+      "en": "Kai",
+      "neutral": true
     },
     {
       "ru": "Мира",
-      "en": "Mira"
+      "en": "Mira",
+      "neutral": true
     },
     {
       "ru": "Лиам",
-      "en": "Liam"
+      "en": "Liam",
+      "neutral": true
     },
     {
       "ru": "Ава",
-      "en": "Ava"
+      "en": "Ava",
+      "neutral": true
     },
     {
       "ru": "Элла",
-      "en": "Ella"
+      "en": "Ella",
+      "neutral": true
     },
     {
       "ru": "Феликс",
-      "en": "Felix"
+      "en": "Felix",
+      "neutral": true
     },
     {
       "ru": "Клара",
-      "en": "Clara"
+      "en": "Clara",
+      "neutral": true
     },
     {
       "ru": "Руби",
-      "en": "Ruby"
+      "en": "Ruby",
+      "neutral": true
     },
     {
       "ru": "Джек",
@@ -379,7 +419,8 @@
     },
     {
       "ru": "Роза",
-      "en": "Rosa"
+      "en": "Rosa",
+      "neutral": true
     },
     {
       "ru": "Алия",
@@ -391,7 +432,8 @@
     },
     {
       "ru": "Ирис",
-      "en": "Iris"
+      "en": "Iris",
+      "neutral": true
     },
     {
       "ru": "Яра",
@@ -399,7 +441,8 @@
     },
     {
       "ru": "Марко",
-      "en": "Marco"
+      "en": "Marco",
+      "neutral": true
     },
     {
       "ru": "Самира",
@@ -411,11 +454,13 @@
     },
     {
       "ru": "Мика",
-      "en": "Mika"
+      "en": "Mika",
+      "neutral": true
     },
     {
       "ru": "Ноэль",
-      "en": "Noel"
+      "en": "Noel",
+      "neutral": true
     },
     {
       "ru": "Аян",
@@ -427,7 +472,8 @@
     },
     {
       "ru": "Элиза",
-      "en": "Eliza"
+      "en": "Eliza",
+      "neutral": true
     },
     {
       "ru": "Юна",
@@ -1557,7 +1603,7 @@
     },
     {
       "id": "bowl",
-      "ruGenitive": "миски"
+      "ruGenitive": "прихватки"
     },
     {
       "id": "spatula",
@@ -1637,7 +1683,7 @@
     },
     {
       "id": "cake",
-      "ruGenitive": "кусочка торта"
+      "ruGenitive": "коробочки мармелада"
     },
     {
       "id": "jam",
@@ -1645,7 +1691,7 @@
     },
     {
       "id": "macaron",
-      "ruGenitive": "макарона"
+      "ruGenitive": "печенья-сапожка"
     },
     {
       "id": "wafer",
@@ -1653,7 +1699,7 @@
     },
     {
       "id": "candycane",
-      "ruGenitive": "леденца"
+      "ruGenitive": "спирального леденца"
     },
     {
       "id": "cupcake",
@@ -1802,6 +1848,50 @@
     {
       "id": "spintop",
       "ruGenitive": "юлы"
+    },
+    {
+      "id": "sandMold",
+      "ruGenitive": "формочки"
+    },
+    {
+      "id": "toySpade",
+      "ruGenitive": "детской лопатки"
+    },
+    {
+      "id": "beachSunglasses",
+      "ruGenitive": "солнечных очков"
+    },
+    {
+      "id": "beachUmbrella",
+      "ruGenitive": "пляжного зонта"
+    },
+    {
+      "id": "sandBucket",
+      "ruGenitive": "ведёрка"
+    },
+    {
+      "id": "flipFlops",
+      "ruGenitive": "шлёпанцев"
+    },
+    {
+      "id": "snorkelMask",
+      "ruGenitive": "маски с трубкой"
+    },
+    {
+      "id": "strawHat",
+      "ruGenitive": "соломенной шляпы"
+    },
+    {
+      "id": "beachMat",
+      "ruGenitive": "пляжного коврика"
+    },
+    {
+      "id": "waterGun",
+      "ruGenitive": "водяного пистолета"
+    },
+    {
+      "id": "flippers",
+      "ruGenitive": "ласт"
     }
   ]
 }
