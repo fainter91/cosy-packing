@@ -1,0 +1,17 @@
+html, body { margin:0; background:#faedd5; overflow:hidden; }
+html:fullscreen, html:-webkit-full-screen { background:#faedd5; }
+#unity-container { top:env(safe-area-inset-top,0px)!important; height:calc(100dvh - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))!important; width:min(100vw,56.25dvh)!important; }
+#unity-canvas { width:100%!important; height:100%!important; touch-action:none; }
+#cosy-web-dialog { box-sizing:border-box; position:fixed; width:min(90vw,410px); max-height:calc(100dvh - 40px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px)); overflow:auto; margin:auto; padding:22px 24px 18px; border:0; border-radius:30px; background:linear-gradient(155deg,#fffdf5,#fff1d8); color:#503805; box-shadow:0 7px 0 #c9b48d,0 18px 50px #50380540; text-align:center; font:600 17px/1.45 system-ui,sans-serif; }
+#cosy-web-dialog::backdrop { background:#42240666; }
+#cosy-web-dialog img { display:block; margin:0 auto 6px; border-radius:24px; }
+#cosy-web-dialog h1 { font-size:26px; line-height:1.15; margin:10px 0 16px; }
+#cosy-web-dialog p { margin:12px 0 22px; }
+#cosy-web-dialog button { box-sizing:border-box; display:block; width:100%; min-height:50px; margin:12px 0; padding:11px 16px; border:0; border-radius:999px; font:700 18px/1.25 system-ui,sans-serif; cursor:pointer; }
+#cosy-web-dialog button:focus-visible { outline:3px solid #503805; outline-offset:3px; }
+#cosy-web-dialog .cosy-web-primary { color:#fffaf0; background:linear-gradient(#a5b461,#899a48); box-shadow:inset 0 0 0 1px #77893d,0 3px 0 #74843b; }
+#cosy-web-dialog .cosy-web-secondary { color:#7d8c42; background:#fff7e6; box-shadow:inset 0 0 0 1px #dfbd8d,0 2px 0 #d6bc91; }
+#cosy-web-dialog .cosy-web-link { color:#7d8c42; background:none; box-shadow:none; font-size:15px; min-height:38px; margin-bottom:0; }
+#cosy-web-dialog .cosy-web-instructions { padding:14px; background:#f5e7cd; border-radius:16px; font-size:16px; }
+#cosy-web-dialog .cosy-web-note { font-size:14px; color:#74654a; }
+@media (max-height:560px) { #cosy-web-dialog { padding:12px 20px; } #cosy-web-dialog img { width:48px;height:48px; } #cosy-web-dialog h1 { font-size:22px; margin:8px 0; } #cosy-web-dialog p { margin:8px 0; } }

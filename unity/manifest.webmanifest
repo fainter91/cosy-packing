@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Cosy Packing",
+  "short_name": "Cosy Packing",
+  "description": "Уютная игра про упаковку посылок",
+  "lang": "ru",
+  "start_url": "./?source=homescreen",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#faedd5",
+  "theme_color": "#faedd5",
+  "icons": [
+    { "src": "web-icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "web-icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "web-icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
