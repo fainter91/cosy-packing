@@ -3,6 +3,8 @@
   "musicVolume": 0.24,
   "soundVolume": 1.0,
   "musicFadeSeconds": 1.5,
+  "scrollInertia": 0.135,
+  "scrollFlickSpeed": 400,
   "sounds": {
     "button": 1.0,
     "paper": 1.0,
@@ -47,7 +49,9 @@
     "levelWeights": [
       1,
       0.2,
-      1
+      1,
+      1,
+      0.5
     ]
   },
   "economy": {

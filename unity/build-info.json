@@ -1,29 +1,29 @@
 {
-  "built": "2026-12-15T19:16:54+00:00",
-  "version": "1.4.16",
+  "built": "2026-12-16T17:51:06+00:00",
+  "version": "1.4.22",
   "development": false,
   "unitySplash": false,
   "scene": "Studio",
   "files": [
     {
-      "file": "Build/d7893d84a041-Web.data.unityweb",
-      "bytes": 57164037,
-      "sha256": "d7893d84a041bc44d069e0dc1f459f86540964b9aab5cab6048091a77e7dc413"
+      "file": "Build/92ac2b69ffbf-Web.data.unityweb",
+      "bytes": 57394019,
+      "sha256": "92ac2b69ffbf4f4f20c207266f3dcd9faeb11a640985f7401aa858dfd700f59d"
     },
     {
-      "file": "Build/cf4922b12a8e-Web.framework.js.unityweb",
-      "bytes": 90742,
-      "sha256": "cf4922b12a8e3611befab0c31257f7355264df31402a408617232c52779bfa01"
+      "file": "Build/929c114ce252-Web.framework.js.unityweb",
+      "bytes": 90770,
+      "sha256": "929c114ce252c7b95d9ad714c59dc390f45735fb55a2f35092b2b8166af4becb"
     },
     {
-      "file": "Build/2b4772f04548-Web.loader.js",
+      "file": "Build/bfb50dccbd85-Web.loader.js",
       "bytes": 47867,
-      "sha256": "2b4772f04548474243f10c3dfb5a89a04e83b6694b6cd0b3467de51cd4a8f68b"
+      "sha256": "bfb50dccbd85bfe4e00c64c04b6a91b02f4d35507709106c7abfad0eb291a4c6"
     },
     {
-      "file": "Build/d409f2f40bfa-Web.wasm.unityweb",
-      "bytes": 12307742,
-      "sha256": "d409f2f40bfa6fbdf9e717e0db1d1e93e1b9b4faa7d39ea32c559dd115689267"
+      "file": "Build/269d3353a362-Web.wasm.unityweb",
+      "bytes": 12311282,
+      "sha256": "269d3353a3628161a9690ad319a7d6ed4779c954ed969b363a8936424216572b"
     }
   ]
 }
