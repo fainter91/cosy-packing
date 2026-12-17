@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Cosy Packing — монетизация и live-ops</title>
+<!--
+  ДЛЯ АГЕНТОВ (Claude, Codex). Единственный источник правды по плану монетизации и live-ops.
+  Публикуется на https://fainter91.github.io/cosy-packing/monetization/ — после правки закоммитить и запушить только этот файл.
+  - Текст правится прямо в HTML ниже. Обновить дату в строке «Обновлено».
+  - Цифры экономики сверять с Assets/CosyPacking/Runtime/Tuning.cs (EconomyTuning) и Tools/economy-model.py.
+  - Параметры графика — в JSON-блоке <script id="chart-data">.
+  - Это план и допущения, а не решения: решения владельца фиксировать в GAME_KNOWLEDGE.md.
+  - Пошаговые релизные задачи — на странице ../release/ (release/index.html), не дублировать их здесь.
+-->
+<script type="application/json" id="chart-data">
+{"base": 500, "step": 500, "cap": 3000, "firstPass": 1500, "pay": 150, "collections": 100, "mark": 50}
+</script>
+<style>
+  :root { --bg:#faf8f4; --card:#fff; --ink:#22201c; --quiet:#6f6a61; --line:#e7e2d8; --track:#efebe3;
+          --good:#5aa469; --mid:#c9a15f; --bad:#d4706a; --accent:#3d7ad6; --grey:#b9b4aa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#1b1a18; --card:#242320; --ink:#eeeae3; --quiet:#a39d92; --line:#36342f; --track:#302e2a; --grey:#6d6860; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:15px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
+  h1 { font-size:24px; margin:0 0 4px; }
+  h2 { font-size:19px; margin:0 0 8px; }
+  h3 { font-size:16px; margin:20px 0 6px; }
+  p { margin:0 0 10px; }
+  .meta { color:var(--quiet); font-size:13px; }
+  .meta a, a { color:var(--accent); }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:20px; margin-top:20px; }
+  .lead { font-size:16px; }
+  .warn { border-left:4px solid var(--mid); }
+  .table-wrap { overflow-x:auto; margin:8px 0 12px; }
+  table { border-collapse:collapse; width:100%; font-size:14px; }
+  th, td { text-align:left; vertical-align:top; padding:7px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--quiet); font-weight:600; font-size:13px; }
+  td.num { white-space:nowrap; font-variant-numeric:tabular-nums; }
+  ul, ol { margin:0 0 10px; padding-left:22px; }
+  li { margin:3px 0; }
+  code { font-size:12.5px; background:var(--track); padding:1px 5px; border-radius:4px; }
+  .note { color:var(--quiet); font-size:13px; }
+  svg text { font-family:inherit; }
+  nav a { margin-right:14px; font-size:13px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Cosy Packing — монетизация и live-ops</h1>
+<div class="meta">Обновлено 2026-12-17 · версия игры 1.4.28 · источник: <code>_pages_tmp/monetization/index.html</code> · <a href="../release/">готовность к релизу →</a></div>
+<nav class="meta" style="margin-top:6px">
+  <a href="#frame">Рамки</a><a href="#now">Экономика сейчас</a><a href="#long">500 уровней</a><a href="#products">Что продаём</a>
+  <a href="#ru">Россия и Казахстан</a><a href="#liveops">Live-ops</a><a href="#metrics">Метрики</a><a href="#road">Порядок</a><a href="#open">Вопросы</a>
+</nav>
+
+<div class="card">
+  <p class="lead">Cosy Packing зарабатывает на рекламе и мягких покупках, но не продаёт сам процесс упаковки. Это рабочий план, точка отправки: цифры — из нашей экономической модели и типичных для казуальных игр ориентиров, а не из данных реальных игроков.</p>
+</div>
+
+<div class="card" id="frame">
+  <h2>Рамки</h2>
+  <ul>
+    <li><b>Постулаты игры:</b> уютная игра-медитация, одна рука, портрет, минимум лишних тапов. Монетизация ненавязчивая и не прерывает упаковку.</li>
+    <li><b>Что не продаём:</b> победу в заказе, звёзды, пропуск уровня. Продаём красоту, удобство и время.</li>
+    <li><b>Баланс:</b> на грани, с небольшим перекосом в пользу игрока. Игрок не должен бросать игру из-за того, что ему нечего делать.</li>
+    <li><b>Аудитория Play:</b> целевая 13+, возрастной рейтинг 3+ (решение 17.12.2026).</li>
+    <li><b>Источник правды по экономике:</b> <code>Tuning.cs</code> и удалённый <code>config.json</code>; модель — <code>Tools/economy-model.py</code>.</li>
+  </ul>
+</div>
+
+<div class="card" id="now">
+  <h2>Экономика сейчас (1.4.28)</h2>
+  <p>Коробки ограничивают длинные сессии, повторы платят полностью, поэтому стены «нечего играть» нет. Узкое место — объём контента: 105 заказов.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Параметр</th><th>Значение</th><th>Поле в config.json</th></tr>
+    <tr><td>Склад</td><td>20 коробок, всегда</td><td><code>boxCapacity</code>, <code>capacityPerCollection: 0</code></td></tr>
+    <tr><td>Восстановление</td><td>1 коробка в 10 мин</td><td><code>boxRefillMinutes</code></td></tr>
+    <tr><td>Реклама за коробки</td><td>+3 коробки, без лимита просмотров</td><td><code>adBoxes</code></td></tr>
+    <tr><td>Докупка</td><td>50 монет за недостающую коробку, пустой склад 1000</td><td><code>refillCost</code> / <code>boxCapacity</code></td></tr>
+    <tr><td>Оплата заказа на 3★</td><td>100–200 по уровню сложности</td><td><code>orderLevelPay</code></td></tr>
+    <tr><td>Повтор</td><td>полная оплата по звёздам, ×2 за рекламу</td><td><code>replayFullPay</code></td></tr>
+    <tr><td>Повторный заказ</td><td>плашка в меню раз в 4 ч после 5 заказов</td><td><code>repeatHours</code>, <code>repeatAfterOrders</code></td></tr>
+    <tr><td>Срочный заказ</td><td>раз в 4 ч после 10 заказов, оплата ×3</td><td><code>expressHours</code>, <code>expressMultiplier</code></td></tr>
+    <tr><td>Коллекции</td><td>первая бесплатно, далее 500, 1000 … 5000; всего 27 500</td><td><code>collectionPrice</code>, <code>collectionPriceStep</code></td></tr>
+    <tr><td>Обязательная реклама</td><td>с 15-го заказа, раз в 3 заказа, не чаще 3 мин</td><td><code>interstitial*</code></td></tr>
+  </table></div>
+  <h3>Что показала модель</h3>
+  <p class="note">14 дней, 100 прогонов; поведение игроков — допущение.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Игрок</th><th>Кампания пройдена</th><th>Заказов в день, дни 1–3</th><th>Реклама за награду в день</th></tr>
+    <tr><td>Казуальный, 2 × 10 мин, без рекламы</td><td class="num">11,8 дня</td><td class="num">17</td><td class="num">0</td></tr>
+    <tr><td>Обычный, 3 сессии</td><td class="num">5,0 дня</td><td class="num">30,5</td><td class="num">16,9</td></tr>
+    <tr><td>Увлечённый, 4 длинные сессии</td><td class="num">2,9 дня</td><td class="num">47,1</td><td class="num">49,3</td></tr>
+  </table></div>
+  <p>К концу двух недель у обычного игрока остаётся около 28 000 монет: тратить их после кампании пока не на что.</p>
+</div>
+
+<div class="card" id="long">
+  <h2>Экономика под 500 уровней</h2>
+  <p>Открытие каждой следующей коллекции должно стоить примерно одинаковое время игры — 1–2 сессии. Нынешний линейный рост цены это правило ломает.</p>
+  <div id="chart"></div>
+  <p class="note">Расчёт грубый: средняя оплата 150 за заказ, первое прохождение коллекции даёт около 1500; не учитывает ×2, срочные заказы и подарок. Показывает форму кривой.</p>
+  <h3>Варианты выравнивания</h3>
+  <ul>
+    <li><b>Плато цены:</b> рост +500 до 3000, дальше 3000 за коллекцию.</li>
+    <li><b>Рост оплаты по главам:</b> <code>orderLevelPay</code> увеличивается, например, на 5% каждые 10 коллекций.</li>
+    <li><b>Сочетание:</b> медленный рост цены и оплаты вместе, чтобы числа в интерфейсе тоже росли и ощущался прогресс.</li>
+  </ul>
+  <h3>Мета-слой — главная трата монет</h3>
+  <ul>
+    <li><b>Обустройство мастерской:</b> мебель, декор, растения, наряды уточки-маскота. Новое открывается по прогрессу кампании.</li>
+    <li><b>Бездонная трата, которая радует:</b> забирает излишек монет и служит витриной для косметики из пропуска.</li>
+    <li><b>Ориентир баланса:</b> у среднего игрока на руках не больше 2–3 покупок декора. Копятся дольше — нужны новые траты; всегда ноль — слишком жёстко.</li>
+    <li><b>Расширение склада</b> — вторая трата: несколько ступеней, каждая дороже предыдущей.</li>
+  </ul>
+</div>
+
+<div class="card" id="products">
+  <h2>Что продаём</h2>
+  <p>Продаём время, удобство и красоту, но никогда не победу в заказе. Цены — ориентиры для обсуждения; региональные цены поставит магазин.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Продукт</th><th>Что даёт</th><th>Ориентир цены</th><th>Когда</th></tr>
+    <tr><td>Расширение склада</td><td>+10 к вместимости коробок, 2–3 ступени</td><td class="num">$2–3 за ступень</td><td>первым</td></tr>
+    <tr><td>Стартовый набор</td><td>склад +10, 5000 монет, эксклюзивный декор; один раз, 48 часов после 10-го заказа</td><td class="num">$1,99</td><td>первым</td></tr>
+    <tr><td>Без рекламы</td><td>убирает обязательную рекламу; награды за просмотр остаются по желанию</td><td class="num">$4,99</td><td>первым</td></tr>
+    <tr><td>Пакеты монет</td><td>3–4 размера, бонус растёт с размером</td><td class="num">$0,99–19,99</td><td>с мета-слоем</td></tr>
+    <tr><td>Сезонный пропуск</td><td>бесплатная линейка + премиум: декор, наряды, сезонная коллекция, ×2 к подарку</td><td class="num">$4,99 за сезон</td><td>к релизу</td></tr>
+    <tr><td>Клуб упаковщика (подписка)</td><td>без рекламы, ежедневные монеты, ранний доступ к коллекциям</td><td class="num">$2,99 в месяц</td><td>после метрик</td></tr>
+  </table></div>
+  <ul>
+    <li>Ничего купленного не делает заказ проще: предметы, физика и звёзды одинаковые у всех.</li>
+    <li>Всё, что продаётся за деньги, можно хотя бы частично получить игрой: сезонный декор бесплатной линейки, коробки за рекламу.</li>
+    <li>Подписка не должна обесценить «Без рекламы» и пропуск: сначала посмотреть, сколько игроков их покупают.</li>
+  </ul>
+</div>
+
+<div class="card warn" id="ru">
+  <h2>Россия и Казахстан</h2>
+  <p>В России основной доход будет от рекламы, а покупки через Google Play там почти не сработают. Сведения ниже — по памяти на 2025–2026, перед выбором SDK проверить актуальность.</p>
+  <div class="table-wrap"><table>
+    <tr><th></th><th>Россия</th><th>Казахстан и другие страны</th></tr>
+    <tr><td>Реклама Google (AdMob)</td><td>с 2022 года не показывается — дохода нет</td><td>работает</td></tr>
+    <tr><td>Yandex Mobile Ads</td><td>работает — основная сеть</td><td>работает (KZ)</td></tr>
+    <tr><td>Покупки в Google Play</td><td>российскими картами не работают</td><td>работают</td></tr>
+    <tr><td>RuStore</td><td>покупки российскими картами работают; нужна отдельная сборка со своим платёжным SDK</td><td>—</td></tr>
+  </table></div>
+  <ul>
+    <li><b>Рекомендация:</b> Yandex Mobile Ads основной сетью, AdMob позже через медиацию для других стран; аналитика и падения — AppMetrica.</li>
+    <li>Для России важнее награды за просмотр рекламы, чем цены в магазине: их ценность и частоту настраивать в первую очередь.</li>
+    <li>Выпуск в RuStore — после Google Play, если российская аудитория окажется заметной.</li>
+  </ul>
+</div>
+
+<div class="card" id="liveops">
+  <h2>Календарь live-ops</h2>
+  <p>Три скорости: событие каждую неделю, сезон каждый месяц, новые уровни раз в 2–4 недели. Почти всё, кроме новых предметов, выкладывается удалённо, без сборки.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Ритм</th><th>Что выходит</th><th>Как доставляем</th><th>Затраты</th></tr>
+    <tr><td>Каждую неделю</td><td>событие на выходные: ×2 к монетам, особый покупатель, тематический срочный заказ</td><td><code>config.json</code></td><td>минимальные</td></tr>
+    <tr><td>Раз в 2–4 недели</td><td>глава из 5–10 заказов на имеющихся предметах</td><td>удалённая кампания</td><td>дизайн уровней</td></tr>
+    <tr><td>Раз в месяц</td><td>сезон: тема, пропуск, сезонная коллекция, декор мастерской</td><td>сборка: новые модели и иконки</td><td>основные</td></tr>
+    <tr><td>По праздникам</td><td>Новый год, 8 Марта, Наурыз, Хэллоуин — оформление, покупатели, имена</td><td><code>config.json</code> + <code>voices.json</code>, декор сборкой</td><td>средние</td></tr>
+    <tr><td>Раз в квартал</td><td>крупное обновление: новая механика упаковки или комната</td><td>сборка</td><td>крупные</td></tr>
+  </table></div>
+  <p><b>Запас контента.</b> До запуска сезонов нужен задел минимум на 2 месяца: 2 сезона и 4 главы. Иначе первый же пропуск поддержки сломает ритм.</p>
+  <p><b>Что нужно в коде до этого:</b> удалённая выдача кампании и событий по датам (начало, конец, часовой пояс сервера), чтобы не зависеть от проверки обновлений в магазине.</p>
+</div>
+
+<div class="card" id="metrics">
+  <h2>Метрики и рычаги</h2>
+  <p>Баланс крутим удалённо через <code>config.json</code>, по метрикам ниже. Пороги — типичные для казуальных головоломок ориентиры по памяти; после первых недель заменим их своими.</p>
+  <div class="table-wrap"><table>
+    <tr><th>Метрика</th><th>Ориентир</th><th>Если хуже — что проверить</th></tr>
+    <tr><td>Удержание D1 / D7 / D30</td><td class="num">35–40% / 12–15% / 5%</td><td>обучение и первые 10 заказов; стена коробок</td></tr>
+    <tr><td>Заказ, на котором бросают</td><td>нет резких пиков</td><td>сложность этого заказа и цена следующей коллекции</td></tr>
+    <tr><td>Реклама за награду на активного игрока в день</td><td class="num">5–10</td><td>ценность наград: ×2 и +3 коробки</td></tr>
+    <tr><td>Обязательная реклама в день</td><td class="num">не более 6–8</td><td>частота <code>interstitial*</code>, отток после показа</td></tr>
+    <tr><td>Доля платящих</td><td class="num">2–4%</td><td>видимость магазина, стартовый набор (в России ниже из-за оплаты)</td></tr>
+    <tr><td>Монеты на руках, медиана и 90-й перцентиль</td><td>1–2 цены следующей покупки</td><td>копятся — нужны траты; всегда ноль — слишком жёстко</td></tr>
+    <tr><td>Доля повторов в заказах</td><td>меньше половины до конца кампании</td><td>гринд: цена коллекций или оплата повтора</td></tr>
+  </table></div>
+  <h3>Рычаги и откаты</h3>
+  <ul>
+    <li><code>replayFullPay</code> — если повторы вытесняют новые заказы, вернуть в <code>false</code>: повтор платит только за новые звёзды.</li>
+    <li><code>collectionPriceStep</code> — шаг цены коллекций; первый рычаг, если бросают перед покупкой.</li>
+    <li><code>orderLevelPay</code> — оплата по сложности; мягче всего поднимает доход всем.</li>
+    <li><code>repeatHours</code>, <code>repeatAfterOrders</code> — как часто появляется плашка повтора.</li>
+    <li><code>boxRefillMinutes</code>, <code>adBoxes</code>, <code>refillCost</code> — жёсткость стены коробок.</li>
+    <li><code>interstitial*</code> — частота обязательной рекламы; снижать первой, если падает D1.</li>
+  </ul>
+  <p>Меняем один рычаг за раз и записываем дату в <code>CHANGELOG.md</code>, чтобы видеть эффект в метриках. События уже пишутся через <code>Analytics.Track</code>, но только в локальный лог: нужен SDK аналитики.</p>
+</div>
+
+<div class="card" id="road">
+  <h2>Порядок внедрения</h2>
+  <ol>
+    <li><b>Склад и стартовый набор</b> + «Без рекламы» и SDK аналитики. Переход дальше — когда есть метрики двух недель.</li>
+    <li><b>Мета-слой:</b> мастерская и декор, пакеты монет, плато цены коллекций. Переход — когда монетам есть куда уходить.</li>
+    <li><b>Сезоны к релизу:</b> сезонный пропуск, события недели, запас контента на 2 месяца. Переход — когда пропуск покупают.</li>
+    <li><b>Подписка «Клуб упаковщика».</b></li>
+  </ol>
+  <p class="note">Конкретные релизные задачи и их статус — на странице <a href="../release/">готовности к релизу</a>.</p>
+</div>
+
+<div class="card" id="open">
+  <h2>Открытые вопросы</h2>
+  <ul>
+    <li>Кривая цены коллекций под 500 уровней: плато, рост оплаты или сочетание.</li>
+    <li>Ступени и цены расширения склада: за деньги, за монеты или оба варианта.</li>
+    <li>Состав мета-слоя: мастерская, комнаты, маскот.</li>
+    <li>Региональные цены для России и Казахстана; нужен ли RuStore.</li>
+    <li>Удалённые события по датам: объём работы в коде.</li>
+  </ul>
+</div>
+</main>
+<script>
+(function () {
+  const p = JSON.parse(document.getElementById('chart-data').textContent);
+  const price = k => p.base + p.step * (k - 1), flat = k => Math.min(price(k), p.cap);
+  const grind = v => Math.max(0, (v - p.firstPass) / p.pay);
+  const ks = [1]; for (let k = 5; k <= p.collections; k += 5) ks.push(k);
+  const ymax = Math.ceil(grind(price(p.collections)) / 100) * 100;
+  const W = 760, H = 330, x0 = 56, x1 = 730, y0 = 70, y1 = 280;
+  const X = k => x0 + (k - 1) / (p.collections - 1) * (x1 - x0), Y = v => y1 - v / ymax * (y1 - y0);
+  const line = f => ks.map(k => X(k).toFixed(1) + ',' + Y(grind(f(k))).toFixed(1)).join(' ');
+  let g = '';
+  for (let v = 0; v <= ymax; v += 100) g += `<line x1="${x0}" x2="${x1}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${x0 - 8}" y="${Y(v) + 4}" text-anchor="end" font-size="12" fill="var(--quiet)">${v}</text>`;
+  [1, 20, 40, 60, 80, 100].filter(k => k <= p.collections).forEach(k => g += `<text x="${X(k)}" y="${y1 + 20}" text-anchor="middle" font-size="12" fill="var(--quiet)">${k}</text>`);
+  const m = p.mark, a = Math.round(grind(price(m))), b = Math.round(grind(flat(m)));
+  const last = p.collections;
+  document.getElementById('chart').innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Линейная цена требует всё больше повторов; плато держит около ${b}">
+    <text x="0" y="22" font-size="15" font-weight="600" fill="var(--ink)">Линейная цена требует всё больше повторов; плато держит около ${b}</text>
+    <text x="0" y="42" font-size="12" fill="var(--quiet)">Повторов сверх первого прохождения, чтобы купить коллекцию № k; 500 уровней = ${p.collections} коллекций по 5 заказов</text>
+    ${g}
+    <line x1="${X(m)}" x2="${X(m)}" y1="${y0 - 6}" y2="${y1}" stroke="var(--quiet)" stroke-dasharray="4 4"/>
+    <text x="${X(m) - 6}" y="${y0 + 4}" text-anchor="end" font-size="12" fill="var(--quiet)">${m}-я коллекция</text>
+    <polyline points="${line(price)}" fill="none" stroke="var(--grey)" stroke-width="2.5"/>
+    <polyline points="${line(flat)}" fill="none" stroke="var(--accent)" stroke-width="2.5"/>
+    <text x="${X(m) - 10}" y="${Y(a) - 10}" text-anchor="end" font-size="13" font-weight="600" fill="var(--ink)">${a}</text>
+    <text x="${X(m) + 8}" y="${Y(b) - 8}" font-size="13" font-weight="600" fill="var(--ink)">${b}</text>
+    <text x="${X(last)}" y="${Y(grind(price(last))) - 10}" text-anchor="end" font-size="12.5" fill="var(--ink)">Сейчас: +${p.step} за каждую коллекцию</text>
+    <text x="${X(last)}" y="${Y(grind(flat(last))) - 10}" text-anchor="end" font-size="12.5" fill="var(--accent)">Плато: рост до ${p.cap}, дальше ровно</text>
+    <text x="${(x0 + x1) / 2}" y="${H - 6}" text-anchor="middle" font-size="12" fill="var(--quiet)">Номер коллекции</text>
+  </svg>`;
+})();
+</script>
+</body>
+</html>
