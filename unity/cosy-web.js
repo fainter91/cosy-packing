@@ -136,8 +136,10 @@
   };
   // Layout: the canvas always covers the whole viewport and Unity pads its own UI by the reported
   // safe-area insets, so the notch strip shows the current screen's background, not a page colour.
-  // In full screen / installed mode the size is frozen: a swipe that briefly reveals the system bars
-  // must not resize the canvas (Unity would re-layout the whole UI).
+  // In full screen / installed mode a swipe that briefly reveals the system bars must not shrink the
+  // canvas or push the UI down, so the largest height and the smallest insets seen since the last
+  // settle are kept. 1.7.2: a settle can itself happen while the bars are still showing (returning
+  // from the background), so later readings keep correcting it instead of freezing a too-big top inset.
   const layout = { height: 0, top: 0, bottom: 0, key: '' };
   let probe = null, settleTimer = 0;
   function insets() {
@@ -153,15 +155,24 @@
     const height = window.innerHeight, edge = insets();
     if (!immersive) { layout.height = height; layout.top = edge.top; layout.bottom = edge.bottom; }
     else if (key !== layout.key || settled) {
-      // Measured once the mode or orientation settles; transient bars are ignored afterwards.
+      // Re-measured when the mode or orientation settles.
       layout.height = height; layout.top = edge.top; layout.bottom = edge.bottom;
-    } else layout.height = Math.max(layout.height, height);
+    } else {
+      layout.height = Math.max(layout.height, height);
+      layout.top = Math.min(layout.top, edge.top); layout.bottom = Math.min(layout.bottom, edge.bottom);
+    }
     layout.key = key;
+    if (window.scrollX || window.scrollY) window.scrollTo(0, 0); // the page itself never scrolls
     document.documentElement.style.setProperty('--cosy-h', layout.height + 'px');
   }
   function refit() { fit(false); clearTimeout(settleTimer); settleTimer = setTimeout(() => { if (layout.key.startsWith('i')) fit(true); }, 350); }
   window.addEventListener('resize', () => fit(false));
   window.addEventListener('orientationchange', refit);
+  // Coming back from the background (app switch, screen lock) the browser may restore full screen
+  // with the system bars showing for a moment: measure again, the min/max rule then cleans it up.
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') refit(); });
+  window.addEventListener('pageshow', refit);
+  if (window.visualViewport) window.visualViewport.addEventListener('resize', () => fit(false));
   function armFullscreen() {
     if (!mobile() || installed() || !supported() || read(preferenceKey) === 'off' || fullscreen()) return;
     const once = () => { window.removeEventListener('pointerup', once, true); window.removeEventListener('touchend', once, true); if (!fullscreen() && !currentDialog) setFullscreen(true, true); };
