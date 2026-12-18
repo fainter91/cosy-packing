@@ -1719,7 +1719,7 @@
     },
     {
       "id": "camera",
-      "ruGenitive": "фотоаппарата"
+      "ruGenitive": "моментальной камеры"
     },
     {
       "id": "bagtag",
@@ -1892,6 +1892,26 @@
     {
       "id": "flippers",
       "ruGenitive": "ласт"
+    },
+    {
+      "id": "passportCase",
+      "ruGenitive": "чехла для паспорта"
+    },
+    {
+      "id": "travelAdapter",
+      "ruGenitive": "дорожного переходника"
+    },
+    {
+      "id": "sleepMask",
+      "ruGenitive": "маски для сна"
+    },
+    {
+      "id": "travelComb",
+      "ruGenitive": "дорожной расчёски"
+    },
+    {
+      "id": "waistBag",
+      "ruGenitive": "поясной сумки"
     }
   ]
 }
