@@ -57,9 +57,9 @@
     ]
   },
   "economy": {
-    "startBoxes": 20,
+    "startBoxes": 10,
     "startGems": 1500,
-    "boxCapacity": 20,
+    "boxCapacity": 10,
     "capacityPerCollection": 0,
     "capacityBonusCollections": 3,
     "boxRefillMinutes": 10.0,
